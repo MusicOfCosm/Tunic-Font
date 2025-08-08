@@ -16,6 +16,8 @@ I worked on it almost every week until August 2024, at which point I stopped.
 
 A year later, on the 4th of August 2025, I decided to go back to this project and put it on Github since I had nothing better to do.
 
+> **Note:** I originally did this project for myself, by myself. It's only after I was about to first finish this project that allowed myself to look through the wiki to compare what I've done. It's the reason why I call it "Tunic Script" and not "Trunic".
+
 ## List of glyphs and how to read the Tunic script
 
 See [Tunic_Script.pdf](Tunic_Script.pdf)
@@ -25,7 +27,7 @@ See [Tunic_Script.pdf](Tunic_Script.pdf)
 - [Inkscape](https://inkscape.org/)
 - [FontForge](https://fontforge.org/en-US/)
 - OpenType Feature File (.fea file)
-- The uncompressed manual from the [wiki](https://book.tunic.wiki/) and the many, *many* screenshots from the game I took. I binarized and scaled them up to use as references.
+- The uncompressed [manual](https://book.tunic.wiki/) and the many, *many* screenshots from the game I took. I binarized and scaled them up to use as references.
 
 ## Useful links
 
