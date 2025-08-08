@@ -1,0 +1,171 @@
+languagesystem DFLT dflt; #default to fall back to
+languagesystem latn dflt; #to latin
+
+@vowels = [
+    ae               #æ
+    openo            #ɔ 0254
+    scripta          #ɑ
+    smallI           #ɪ 026A
+    epsilon          #ɛ 025B
+    upsilon          #ʊ 028A
+    schwa            #ə (@)
+    turnedV          #ʌ
+    schwa_r          #ɚ
+    reverseepsilon_r #ɝ
+    upsilon_r        #ʊr
+    i
+    u
+    openo_r          #ɔr
+    scripta_r        #ɑr
+    smallI_r         #ɪr
+    e_smallI         #eɪ
+    a_smallI         #aɪ
+    openo_smallI     #ɔɪ
+    a_upsilon        #aʊ
+    o_upsilon        #oʊ
+    epsilon_r        #ɛr
+];
+
+@consonants = [
+    m
+    n
+    eng #ŋ
+    p
+    b
+    t
+    d
+    k
+    g
+    d_ezh #dʒ
+    t_esh #tʃ
+    f
+    v
+    theta #θ
+    eth #ð
+    s
+    z
+    esh #ʃ
+    ezh #ʒ
+    h
+    turnedr #ɹ
+    j
+    w
+    l
+];
+
+@glyphs = [@vowels @consonants degree];
+
+@punctuation = [period comma colon semicolon hyphen exclam question];
+
+# @all = [@glyphs @punctuation];
+
+feature liga {
+    lookup LetterToGlyph1 {
+        sub E  by epsilon; #ɛ 025B
+        sub I  by smallI; #ɪ 026A
+        sub O  by openo; #ɔ 0254
+        sub A  by scripta; #ɑ
+        sub U  by upsilon; #ʊ 028A
+    } LetterToGlyph1;
+
+    lookup Ligatures {
+        sub a e          by ae; #æ
+        sub at r         by schwa_r; #ɚ
+        sub three r      by reverseepsilon_r; #ɝ
+        sub upsilon r    by upsilon_r; #ʊr
+        sub scripta r    by scripta_r; #ɑr
+        sub openo r      by openo_r; #ɔr
+        sub smallI r     by smallI_r; #ɪr
+        sub epsilon r    by epsilon_r; #ɛr
+        sub e smallI     by e_smallI; #eɪ
+        sub a smallI     by a_smallI; #aɪ
+        sub openo smallI by openo_smallI; #ɔɪ
+        sub a upsilon    by a_upsilon; #aʊ
+        sub o upsilon    by o_upsilon; #oʊ
+
+        sub n g          by eng; #ŋ
+        sub T H          by theta; #θ
+        sub t h          by eth; #ð
+        sub d Z          by d_ezh; #dʒ
+        sub t S          by t_esh; #tʃ
+    } Ligatures;
+
+    lookup LetterToGlyph2 {
+        sub at by schwa; #ə (@)
+        sub V  by turnedV; #ʌ
+
+        sub S  by esh; #ʃ
+        sub Z  by ezh; #ʒ
+        sub r  by turnedr; #ɹ
+    } LetterToGlyph2;
+
+    lookup addPoint {
+        ignore sub degree      @vowels' @consonants;
+        ignore sub @consonants @vowels' @consonants;
+        sub ae'               @consonants by degree ae;
+        sub openo'            @consonants by degree openo;
+        sub scripta'          @consonants by degree scripta;
+        sub smallI'           @consonants by degree smallI;
+        sub epsilon'          @consonants by degree epsilon;
+        sub upsilon'          @consonants by degree upsilon;
+        sub schwa'            @consonants by degree schwa;
+        sub turnedV'          @consonants by degree turnedV;
+        sub i'                @consonants by degree i;
+        sub u'                @consonants by degree u;
+        sub schwa_r'          @consonants by degree schwa_r;
+        sub reverseepsilon_r' @consonants by degree reverseepsilon_r;
+        sub upsilon_r'        @consonants by degree upsilon_r;
+        sub openo_r'          @consonants by degree openo_r;
+        sub scripta_r'        @consonants by degree scripta_r;
+        sub smallI_r'         @consonants by degree smallI_r;
+        sub e_smallI'         @consonants by degree e_smallI;
+        sub a_smallI'         @consonants by degree a_smallI;
+        sub openo_smallI'     @consonants by degree openo_smallI;
+        sub a_upsilon'        @consonants by degree a_upsilon;
+        sub o_upsilon'        @consonants by degree o_upsilon;
+        sub epsilon_r'        @consonants by degree epsilon_r;
+    } addPoint;
+    lookup addPoint2 { #addPoint doesn't take into account if there already was a vowel-consonant pair
+        sub degree @vowels @consonants ae'               @consonants by degree ae;
+        sub degree @vowels @consonants openo'            @consonants by degree openo;
+        sub degree @vowels @consonants scripta'          @consonants by degree scripta;
+        sub degree @vowels @consonants smallI'           @consonants by degree smallI;
+        sub degree @vowels @consonants epsilon'          @consonants by degree epsilon;
+        sub degree @vowels @consonants upsilon'          @consonants by degree upsilon;
+        sub degree @vowels @consonants schwa'            @consonants by degree schwa;
+        sub degree @vowels @consonants turnedV'          @consonants by degree turnedV;
+        sub degree @vowels @consonants i'                @consonants by degree i;
+        sub degree @vowels @consonants u'                @consonants by degree u;
+        sub degree @vowels @consonants schwa_r'          @consonants by degree schwa_r;
+        sub degree @vowels @consonants reverseepsilon_r' @consonants by degree reverseepsilon_r;
+        sub degree @vowels @consonants upsilon_r'        @consonants by degree upsilon_r;
+        sub degree @vowels @consonants openo_r'          @consonants by degree openo_r;
+        sub degree @vowels @consonants scripta_r'        @consonants by degree scripta_r;
+        sub degree @vowels @consonants smallI_r'         @consonants by degree smallI_r;
+        sub degree @vowels @consonants e_smallI'         @consonants by degree e_smallI;
+        sub degree @vowels @consonants a_smallI'         @consonants by degree a_smallI;
+        sub degree @vowels @consonants openo_smallI'     @consonants by degree openo_smallI;
+        sub degree @vowels @consonants a_upsilon'        @consonants by degree a_upsilon;
+        sub degree @vowels @consonants o_upsilon'        @consonants by degree o_upsilon;
+        sub degree @vowels @consonants epsilon_r'        @consonants by degree epsilon_r;
+    } addPoint2;
+} liga;
+
+feature kern {
+    lookup pair {
+        pos degree' -449 @vowels' -449 @consonants; #vowcon
+
+        #convow
+        pos degree @vowels @consonants' 0 @vowels;
+        pos @consonants' -449 @vowels;
+    } pair;
+
+    lookup punctuation { #Unfortunately can't use floats. Note that punctuation LBearing is 134.851 px and space is 311.296 to account for glyphs RBearing
+        pos @punctuation @punctuation 49; #49.037 (183.888 - 134.851 [LBearing])
+        pos @glyphs @punctuation 61; #61.296 (because of glyphs RBearing)
+
+        pos space space 250; #actual value
+        pos @punctuation space 44; #44.220 (294.220 - 250)
+        pos @punctuation @glyphs 92; #Not sure what to put
+    } punctuation;
+} kern;

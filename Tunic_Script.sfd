@@ -1,0 +1,3379 @@
+SplineFontDB: 3.2
+FontName: Tunic
+FullName: Tunic Script
+FamilyName: Tunic
+Weight: Regular
+Copyright: Copyright (c) 2025, Matthieu Courtines
+Version: 1.2.2
+ItalicAngle: 0
+UnderlinePosition: 0
+UnderlineWidth: 0
+Ascent: 800
+Descent: 200
+InvalidEm: 0
+LayerCount: 2
+Layer: 0 0 "Back" 1
+Layer: 1 0 "Fore" 0
+HasVMetrics: 1
+XUID: [1021 495 1163847665 4669]
+OS2Version: 0
+OS2_WeightWidthSlopeOnly: 0
+OS2_UseTypoMetrics: 0
+CreationTime: 1723044094
+ModificationTime: 1754569903
+PfmFamily: 17
+TTFWeight: 400
+TTFWidth: 5
+LineGap: 90
+VLineGap: 90
+OS2TypoAscent: 0
+OS2TypoAOffset: 1
+OS2TypoDescent: 0
+OS2TypoDOffset: 1
+OS2TypoLinegap: 90
+OS2WinAscent: 0
+OS2WinAOffset: 1
+OS2WinDescent: 0
+OS2WinDOffset: 1
+HheadAscent: 0
+HheadAOffset: 1
+HheadDescent: 0
+HheadDOffset: 1
+OS2Vendor: 'PfEd'
+Lookup: 1 0 0 "LetterToGlyph1" { "LetterToGlyph1 subtable"  } ['liga' ('latn' <'dflt' > 'DFLT' <'dflt' > ) ]
+Lookup: 4 0 1 "Ligatures" { "Ligatures subtable"  } ['liga' ('latn' <'dflt' > 'DFLT' <'dflt' > ) ]
+Lookup: 1 0 0 "LetterToGlyph2" { "LetterToGlyph2 subtable"  } ['liga' ('latn' <'dflt' > 'DFLT' <'dflt' > ) ]
+Lookup: 6 0 0 "addPoint" { "addPoint contextual 0"  "addPoint contextual 1"  "addPoint contextual 2"  "addPoint contextual 3"  "addPoint contextual 4"  "addPoint contextual 5"  "addPoint contextual 6"  "addPoint contextual 7"  "addPoint contextual 8"  "addPoint contextual 9"  "addPoint contextual 10"  "addPoint contextual 11"  "addPoint contextual 12"  "addPoint contextual 13"  "addPoint contextual 14"  "addPoint contextual 15"  "addPoint contextual 16"  "addPoint contextual 17"  "addPoint contextual 18"  "addPoint contextual 19"  "addPoint contextual 20"  "addPoint contextual 21"  "addPoint contextual 22"  "addPoint contextual 23"  } ['liga' ('latn' <'dflt' > 'DFLT' <'dflt' > ) ]
+Lookup: 2 0 0 "Multiple Substitution lookup 4" { "Multiple Substitution lookup 4 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 5" { "Multiple Substitution lookup 5 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 6" { "Multiple Substitution lookup 6 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 7" { "Multiple Substitution lookup 7 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 8" { "Multiple Substitution lookup 8 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 9" { "Multiple Substitution lookup 9 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 10" { "Multiple Substitution lookup 10 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 11" { "Multiple Substitution lookup 11 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 12" { "Multiple Substitution lookup 12 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 13" { "Multiple Substitution lookup 13 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 14" { "Multiple Substitution lookup 14 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 15" { "Multiple Substitution lookup 15 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 16" { "Multiple Substitution lookup 16 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 17" { "Multiple Substitution lookup 17 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 18" { "Multiple Substitution lookup 18 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 19" { "Multiple Substitution lookup 19 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 20" { "Multiple Substitution lookup 20 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 21" { "Multiple Substitution lookup 21 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 22" { "Multiple Substitution lookup 22 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 23" { "Multiple Substitution lookup 23 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 24" { "Multiple Substitution lookup 24 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 25" { "Multiple Substitution lookup 25 subtable"  } []
+Lookup: 6 0 0 "addPoint2" { "addPoint2 contextual 0"  "addPoint2 contextual 1"  "addPoint2 contextual 2"  "addPoint2 contextual 3"  "addPoint2 contextual 4"  "addPoint2 contextual 5"  "addPoint2 contextual 6"  "addPoint2 contextual 7"  "addPoint2 contextual 8"  "addPoint2 contextual 9"  "addPoint2 contextual 10"  "addPoint2 contextual 11"  "addPoint2 contextual 12"  "addPoint2 contextual 13"  "addPoint2 contextual 14"  "addPoint2 contextual 15"  "addPoint2 contextual 16"  "addPoint2 contextual 17"  "addPoint2 contextual 18"  "addPoint2 contextual 19"  "addPoint2 contextual 20"  "addPoint2 contextual 21"  } ['liga' ('latn' <'dflt' > 'DFLT' <'dflt' > ) ]
+Lookup: 2 0 0 "Multiple Substitution lookup 27" { "Multiple Substitution lookup 27 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 28" { "Multiple Substitution lookup 28 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 29" { "Multiple Substitution lookup 29 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 30" { "Multiple Substitution lookup 30 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 31" { "Multiple Substitution lookup 31 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 32" { "Multiple Substitution lookup 32 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 33" { "Multiple Substitution lookup 33 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 34" { "Multiple Substitution lookup 34 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 35" { "Multiple Substitution lookup 35 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 36" { "Multiple Substitution lookup 36 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 37" { "Multiple Substitution lookup 37 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 38" { "Multiple Substitution lookup 38 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 39" { "Multiple Substitution lookup 39 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 40" { "Multiple Substitution lookup 40 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 41" { "Multiple Substitution lookup 41 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 42" { "Multiple Substitution lookup 42 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 43" { "Multiple Substitution lookup 43 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 44" { "Multiple Substitution lookup 44 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 45" { "Multiple Substitution lookup 45 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 46" { "Multiple Substitution lookup 46 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 47" { "Multiple Substitution lookup 47 subtable"  } []
+Lookup: 2 0 0 "Multiple Substitution lookup 48" { "Multiple Substitution lookup 48 subtable"  } []
+Lookup: 264 0 0 "pair" { "pair contextual 0"  "pair contextual 1"  "pair contextual 2"  } ['kern' ('latn' <'dflt' > 'DFLT' <'dflt' > ) ]
+Lookup: 257 0 0 "Single Positioning lookup 1" { "Single Positioning lookup 1 subtable"  } []
+Lookup: 257 0 0 "Single Positioning lookup 2" { "Single Positioning lookup 2 subtable"  } []
+Lookup: 257 0 0 "Single Positioning lookup 3" { "Single Positioning lookup 3 subtable"  } []
+Lookup: 257 0 0 "Single Positioning lookup 4" { "Single Positioning lookup 4 subtable"  } []
+Lookup: 258 0 0 "punctuation" { "punctuation per glyph data 0"  "punctuation kerning class 1"  } ['kern' ('latn' <'dflt' > 'DFLT' <'dflt' > ) ]
+MarkAttachClasses: 1
+DEI: 91125
+KernClass2: 3 4 "punctuation kerning class 1"
+ 261 a_smallI a_upsilon ae b d d_ezh degree e_smallI eng epsilon epsilon_r esh eth ezh f g h i j k l m n o_upsilon openo openo_r openo_smallI p reverseepsilon_r s schwa schwa_r scripta scripta_r smallI smallI_r t t_esh theta turnedV turnedr u upsilon upsilon_r v w z
+ 51 colon comma exclam hyphen period question semicolon
+ 261 a_smallI a_upsilon ae b d d_ezh degree e_smallI eng epsilon epsilon_r esh eth ezh f g h i j k l m n o_upsilon openo openo_r openo_smallI p reverseepsilon_r s schwa schwa_r scripta scripta_r smallI smallI_r t t_esh theta turnedV turnedr u upsilon upsilon_r v w z
+ 51 colon comma exclam hyphen period question semicolon
+ 5 space
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 61 {} 0 {} 0 {} 92 {} 49 {} 44 {}
+ChainPos2: coverage "pair contextual 2" 0 0 0 1
+ 1 0 1
+  Coverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  FCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+ 1
+  SeqLookup: 0 "Single Positioning lookup 4"
+EndFPST
+ChainPos2: coverage "pair contextual 1" 0 0 0 1
+ 1 2 1
+  Coverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+ 1
+  SeqLookup: 0 "Single Positioning lookup 3"
+EndFPST
+ChainPos2: coverage "pair contextual 0" 0 0 0 1
+ 2 0 1
+  Coverage: 6 degree
+  Coverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 2
+  SeqLookup: 0 "Single Positioning lookup 1"
+  SeqLookup: 1 "Single Positioning lookup 2"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 21" 0 0 0 1
+ 1 3 1
+  Coverage: 9 epsilon_r
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 48"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 20" 0 0 0 1
+ 1 3 1
+  Coverage: 9 o_upsilon
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 47"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 19" 0 0 0 1
+ 1 3 1
+  Coverage: 9 a_upsilon
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 46"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 18" 0 0 0 1
+ 1 3 1
+  Coverage: 12 openo_smallI
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 45"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 17" 0 0 0 1
+ 1 3 1
+  Coverage: 8 a_smallI
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 44"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 16" 0 0 0 1
+ 1 3 1
+  Coverage: 8 e_smallI
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 43"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 15" 0 0 0 1
+ 1 3 1
+  Coverage: 8 smallI_r
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 42"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 14" 0 0 0 1
+ 1 3 1
+  Coverage: 9 scripta_r
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 41"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 13" 0 0 0 1
+ 1 3 1
+  Coverage: 7 openo_r
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 40"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 12" 0 0 0 1
+ 1 3 1
+  Coverage: 9 upsilon_r
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 11" 0 0 0 1
+ 1 3 1
+  Coverage: 16 reverseepsilon_r
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 10" 0 0 0 1
+ 1 3 1
+  Coverage: 7 schwa_r
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 9" 0 0 0 1
+ 1 3 1
+  Coverage: 1 u
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 8" 0 0 0 1
+ 1 3 1
+  Coverage: 1 i
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 7" 0 0 0 1
+ 1 3 1
+  Coverage: 7 turnedV
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 6" 0 0 0 1
+ 1 3 1
+  Coverage: 5 schwa
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 5" 0 0 0 1
+ 1 3 1
+  Coverage: 7 upsilon
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 4" 0 0 0 1
+ 1 3 1
+  Coverage: 7 epsilon
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 3" 0 0 0 1
+ 1 3 1
+  Coverage: 6 smallI
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 30"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 2" 0 0 0 1
+ 1 3 1
+  Coverage: 7 scripta
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 29"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 1" 0 0 0 1
+ 1 3 1
+  Coverage: 5 openo
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 28"
+EndFPST
+ChainSub2: coverage "addPoint2 contextual 0" 0 0 0 1
+ 1 3 1
+  Coverage: 2 ae
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  BCoverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 27"
+EndFPST
+ChainSub2: coverage "addPoint contextual 23" 0 0 0 1
+ 1 0 1
+  Coverage: 9 epsilon_r
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 25"
+EndFPST
+ChainSub2: coverage "addPoint contextual 22" 0 0 0 1
+ 1 0 1
+  Coverage: 9 o_upsilon
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 24"
+EndFPST
+ChainSub2: coverage "addPoint contextual 21" 0 0 0 1
+ 1 0 1
+  Coverage: 9 a_upsilon
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 23"
+EndFPST
+ChainSub2: coverage "addPoint contextual 20" 0 0 0 1
+ 1 0 1
+  Coverage: 12 openo_smallI
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 22"
+EndFPST
+ChainSub2: coverage "addPoint contextual 19" 0 0 0 1
+ 1 0 1
+  Coverage: 8 a_smallI
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 21"
+EndFPST
+ChainSub2: coverage "addPoint contextual 18" 0 0 0 1
+ 1 0 1
+  Coverage: 8 e_smallI
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 20"
+EndFPST
+ChainSub2: coverage "addPoint contextual 17" 0 0 0 1
+ 1 0 1
+  Coverage: 8 smallI_r
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 19"
+EndFPST
+ChainSub2: coverage "addPoint contextual 16" 0 0 0 1
+ 1 0 1
+  Coverage: 9 scripta_r
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 18"
+EndFPST
+ChainSub2: coverage "addPoint contextual 15" 0 0 0 1
+ 1 0 1
+  Coverage: 7 openo_r
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 17"
+EndFPST
+ChainSub2: coverage "addPoint contextual 14" 0 0 0 1
+ 1 0 1
+  Coverage: 9 upsilon_r
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 16"
+EndFPST
+ChainSub2: coverage "addPoint contextual 13" 0 0 0 1
+ 1 0 1
+  Coverage: 16 reverseepsilon_r
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 15"
+EndFPST
+ChainSub2: coverage "addPoint contextual 12" 0 0 0 1
+ 1 0 1
+  Coverage: 7 schwa_r
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 14"
+EndFPST
+ChainSub2: coverage "addPoint contextual 11" 0 0 0 1
+ 1 0 1
+  Coverage: 1 u
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 13"
+EndFPST
+ChainSub2: coverage "addPoint contextual 10" 0 0 0 1
+ 1 0 1
+  Coverage: 1 i
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 12"
+EndFPST
+ChainSub2: coverage "addPoint contextual 9" 0 0 0 1
+ 1 0 1
+  Coverage: 7 turnedV
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 11"
+EndFPST
+ChainSub2: coverage "addPoint contextual 8" 0 0 0 1
+ 1 0 1
+  Coverage: 5 schwa
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 10"
+EndFPST
+ChainSub2: coverage "addPoint contextual 7" 0 0 0 1
+ 1 0 1
+  Coverage: 7 upsilon
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 9"
+EndFPST
+ChainSub2: coverage "addPoint contextual 6" 0 0 0 1
+ 1 0 1
+  Coverage: 7 epsilon
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 8"
+EndFPST
+ChainSub2: coverage "addPoint contextual 5" 0 0 0 1
+ 1 0 1
+  Coverage: 6 smallI
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 7"
+EndFPST
+ChainSub2: coverage "addPoint contextual 4" 0 0 0 1
+ 1 0 1
+  Coverage: 7 scripta
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 6"
+EndFPST
+ChainSub2: coverage "addPoint contextual 3" 0 0 0 1
+ 1 0 1
+  Coverage: 5 openo
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 5"
+EndFPST
+ChainSub2: coverage "addPoint contextual 2" 0 0 0 1
+ 1 0 1
+  Coverage: 2 ae
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 1
+  SeqLookup: 0 "Multiple Substitution lookup 4"
+EndFPST
+ChainSub2: coverage "addPoint contextual 1" 0 0 0 1
+ 1 1 1
+  Coverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 0
+EndFPST
+ChainSub2: coverage "addPoint contextual 0" 0 0 0 1
+ 1 1 1
+  Coverage: 180 ae openo scripta smallI epsilon upsilon schwa turnedV schwa_r reverseepsilon_r upsilon_r i u openo_r scripta_r smallI_r e_smallI a_smallI openo_smallI a_upsilon o_upsilon epsilon_r
+  BCoverage: 6 degree
+  FCoverage: 73 m n eng p b t d k g d_ezh t_esh f v theta eth s z esh ezh h turnedr j w l
+ 0
+EndFPST
+LangName: 1033 "" "" "" "" "" "" "" "" "" "" "" "" "" "Copyright (c) 2025, Matthieu Courtines+AAoACgAA-This Font Software is licensed under the SIL Open Font License, Version 1.1.+AAoA-This license is copied below, and is also available with a FAQ at:+AAoA-https://openfontlicense.org+AAoACgAK------------------------------------------------------------+AAoA-SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007+AAoA------------------------------------------------------------+AAoACgAA-PREAMBLE+AAoA-The goals of the Open Font License (OFL) are to stimulate worldwide+AAoA-development of collaborative font projects, to support the font creation+AAoA-efforts of academic and linguistic communities, and to provide a free and+AAoA-open framework in which fonts may be shared and improved in partnership+AAoA-with others.+AAoACgAA-The OFL allows the licensed fonts to be used, studied, modified and+AAoA-redistributed freely as long as they are not sold by themselves. The+AAoA-fonts, including any derivative works, can be bundled, embedded,+AAoA-redistributed and/or sold with any software provided that any reserved+AAoA-names are not used by derivative works. The fonts and derivatives,+AAoA-however, cannot be released under any other type of license. The+AAoA-requirement for fonts to remain under this license does not apply+AAoA-to any document created using the fonts or their derivatives.+AAoACgAA-DEFINITIONS+AAoAIgAA-Font Software+ACIA refers to the set of files released by the Copyright+AAoA-Holder(s) under this license and clearly marked as such. This may+AAoA-include source files, build scripts and documentation.+AAoACgAi-Reserved Font Name+ACIA refers to any names specified as such after the+AAoA-copyright statement(s).+AAoACgAi-Original Version+ACIA refers to the collection of Font Software components as+AAoA-distributed by the Copyright Holder(s).+AAoACgAi-Modified Version+ACIA refers to any derivative made by adding to, deleting,+AAoA-or substituting -- in part or in whole -- any of the components of the+AAoA-Original Version, by changing formats or by porting the Font Software to a+AAoA-new environment.+AAoACgAi-Author+ACIA refers to any designer, engineer, programmer, technical+AAoA-writer or other person who contributed to the Font Software.+AAoACgAA-PERMISSION & CONDITIONS+AAoA-Permission is hereby granted, free of charge, to any person obtaining+AAoA-a copy of the Font Software, to use, study, copy, merge, embed, modify,+AAoA-redistribute, and sell modified and unmodified copies of the Font+AAoA-Software, subject to the following conditions:+AAoACgAA-1) Neither the Font Software nor any of its individual components,+AAoA-in Original or Modified Versions, may be sold by itself.+AAoACgAA-2) Original or Modified Versions of the Font Software may be bundled,+AAoA-redistributed and/or sold with any software, provided that each copy+AAoA-contains the above copyright notice and this license. These can be+AAoA-included either as stand-alone text files, human-readable headers or+AAoA-in the appropriate machine-readable metadata fields within text or+AAoA-binary files as long as those fields can be easily viewed by the user.+AAoACgAA-3) No Modified Version of the Font Software may use the Reserved Font+AAoA-Name(s) unless explicit written permission is granted by the corresponding+AAoA-Copyright Holder. This restriction only applies to the primary font name as+AAoA-presented to the users.+AAoACgAA-4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font+AAoA-Software shall not be used to promote, endorse or advertise any+AAoA-Modified Version, except to acknowledge the contribution(s) of the+AAoA-Copyright Holder(s) and the Author(s) or with their explicit written+AAoA-permission.+AAoACgAA-5) The Font Software, modified or unmodified, in part or in whole,+AAoA-must be distributed entirely under this license, and must not be+AAoA-distributed under any other license. The requirement for fonts to+AAoA-remain under this license does not apply to any document created+AAoA-using the Font Software.+AAoACgAA-TERMINATION+AAoA-This license becomes null and void if any of the above conditions are+AAoA-not met.+AAoACgAA-DISCLAIMER+AAoA-THE FONT SOFTWARE IS PROVIDED +ACIA-AS IS+ACIA, WITHOUT WARRANTY OF ANY KIND,+AAoA-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF+AAoA-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT+AAoA-OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE+AAoA-COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,+AAoA-INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL+AAoA-DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING+AAoA-FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM+AAoA-OTHER DEALINGS IN THE FONT SOFTWARE.+AAoA" "https://openfontlicense.org"
+Encoding: ISO8859-1
+UnicodeInterp: none
+NameList: AGL For New Fonts
+DisplaySize: -48
+AntiAlias: 1
+FitToEm: 0
+WinInfo: 0 38 11
+BeginPrivate: 0
+EndPrivate
+BeginChars: 282 77
+
+StartChar: .notdef
+Encoding: -1 0 0
+Width: 511
+VWidth: 824
+Flags: W
+HStem: 780 20G<0 511.111> 780 20G<0 511.111>
+VStem: 0 511.111<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+0 800 m 1xa0
+ 511.111328125 800 l 5
+ 511.111328125 -200 l 1
+ 0 -200 l 1
+ 0 800 l 1xa0
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: ae
+Encoding: 230 230 1
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.195 61.2891<480.454 509.722> 713.963 20G<224.9 286.197>
+VStem: 0 61.2969<62.6007 91.8848 221.729 251.014>
+LayerCount: 2
+Fore
+SplineSet
+255.548828125 800 m 1
+ 255.548828125 799.99609375 l 1
+ 252.87109375 799.99609375 250.205078125 799.645507812 247.618164062 798.953125 c 0
+ 245.03125 798.259765625 242.546875 797.228515625 240.228515625 795.888671875 c 2
+ 240.212890625 795.875976562 l 1
+ 153.850585938 746.022460938 l 1
+ 101.701171875 715.913085938 l 1
+ 15.3427734375 666.055664062 l 1
+ 15.3212890625 666.043945312 l 2
+ 13.0009765625 664.705078125 10.8662109375 663.069335938 8.9716796875 661.17578125 c 0
+ 7.0791015625 659.282226562 5.44140625 657.149414062 4.103515625 654.831054688 c 0
+ 1.4150390625 650.173828125 0 644.889648438 0 639.51171875 c 2
+ 0 379.836914062 l 2
+ 0.01171875 375.850585938 0.7919921875 371.903320312 2.3115234375 368.217773438 c 0
+ 2.328125 368.173828125 2.3369140625 368.124023438 2.3544921875 368.079101562 c 0
+ 5.4658203125 360.598632812 11.412109375 354.653320312 18.89453125 351.544921875 c 0
+ 18.927734375 351.533203125 18.96484375 351.529296875 18.9990234375 351.512695312 c 0
+ 22.693359375 349.98828125 26.6513671875 349.200195312 30.6484375 349.1953125 c 2
+ 30.6982421875 349.1953125 l 1
+ 480.454101562 349.1953125 l 2
+ 497.379882812 349.1953125 511.100585938 362.9140625 511.099609375 379.838867188 c 0
+ 511.100585938 396.763671875 497.379882812 410.484375 480.454101562 410.484375 c 2
+ 61.296875 410.484375 l 1
+ 61.296875 586.435546875 l 1
+ 61.296875 621.818359375 l 1
+ 91.943359375 639.51171875 l 1
+ 132.342773438 662.837890625 l 1
+ 184.499023438 692.94921875 l 1
+ 224.900390625 716.270507812 l 1
+ 255.55078125 733.962890625 l 1
+ 286.197265625 716.2734375 l 1
+ 465.1328125 612.973632812 l 2
+ 479.7890625 604.512695312 498.532226562 609.530273438 506.997070312 624.18359375 c 0
+ 515.46484375 638.841796875 510.442382812 657.58984375 495.78125 666.052734375 c 2
+ 270.870117188 795.89453125 l 2
+ 266.211914062 798.583984375 260.927734375 800 255.548828125 800 c 1
+30.666015625 252.392578125 m 0
+ 13.7294921875 252.393554688 -0.0009765625 238.6640625 0 221.729492188 c 2
+ 0 91.884765625 l 2
+ -0.0009765625 74.9501953125 13.7294921875 61.2216796875 30.666015625 61.2216796875 c 0
+ 47.6015625 61.22265625 61.330078125 74.951171875 61.3291015625 91.884765625 c 2
+ 61.3291015625 221.729492188 l 2
+ 61.330078125 238.6640625 47.6015625 252.391601562 30.666015625 252.392578125 c 0
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 27 subtable" degree ae
+MultipleSubs2: "Multiple Substitution lookup 4 subtable" degree ae
+Ligature2: "Ligatures subtable" a e
+LCarets2: 1 0
+EndChar
+
+StartChar: degree
+Encoding: 176 176 2
+Width: 449
+VWidth: 824
+Flags: W
+HStem: -200 76.6191<240.946 270.163> -92.7324 76.6211<240.946 270.163>
+VStem: 163.611 76.6191<-122.665 -93.4482> 270.879 76.6211<-122.665 -93.4482>
+LayerCount: 2
+Fore
+SplineSet
+255.5546875 -16.111328125 m 0
+ 205.229492188 -16.111328125 163.611328125 -57.7314453125 163.611328125 -108.056640625 c 0
+ 163.611328125 -158.381835938 205.229492188 -200 255.5546875 -200 c 0
+ 305.879882812 -200 347.5 -158.381835938 347.5 -108.056640625 c 0
+ 347.5 -57.7314453125 305.879882812 -16.111328125 255.5546875 -16.111328125 c 0
+255.5546875 -92.732421875 m 0
+ 264.471679688 -92.732421875 270.87890625 -99.1396484375 270.87890625 -108.056640625 c 0
+ 270.87890625 -116.973632812 264.471679688 -123.380859375 255.5546875 -123.380859375 c 0
+ 246.637695312 -123.380859375 240.23046875 -116.973632812 240.23046875 -108.056640625 c 0
+ 240.23046875 -99.1396484375 246.637695312 -92.732421875 255.5546875 -92.732421875 c 0
+EndSplineSet
+Validated: 521
+Position2: "Single Positioning lookup 1 subtable" dx=0 dy=0 dh=-449 dv=0
+EndChar
+
+StartChar: openo
+Encoding: 256 596 3
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.154 61.2949<61.3008 509.733> 780 20G<255.551 256.892> 780 20G<255.551 256.892>
+VStem: 0 61.3008<62.6024 250.99 410.449 621.807>
+LayerCount: 2
+Fore
+Refer: 71 593 S 1 0 0 1 0 0 2
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 28 subtable" degree openo
+MultipleSubs2: "Multiple Substitution lookup 5 subtable" degree openo
+EndChar
+
+StartChar: smallI
+Encoding: 257 618 4
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.117 61.3311<1.37765 30.6338 480.476 509.734>
+LayerCount: 2
+Fore
+SplineSet
+30.6337890625 410.448242188 m 2
+ 13.71484375 410.447265625 -0.0009765625 396.717773438 0 379.78125 c 0
+ 0.0009765625 362.845703125 13.7158203125 349.1171875 30.6337890625 349.1171875 c 2
+ 480.475585938 349.1171875 l 2
+ 497.39453125 349.116210938 511.110351562 362.845703125 511.111328125 379.78125 c 0
+ 511.111328125 396.71875 497.395507812 410.448242188 480.475585938 410.448242188 c 2
+ 30.6337890625 410.448242188 l 2
+479.166992188 122.520507812 m 2
+ 474.231445312 122.391601562 469.258789062 121.063476562 464.682617188 118.418945312 c 2
+ 334.158203125 42.9873046875 l 1
+ 285.924804688 15.1103515625 l 1
+ 255.307617188 -2.5830078125 l 1
+ 224.689453125 15.1103515625 l 1
+ 176.456054688 42.9873046875 l 1
+ 45.9306640625 118.418945312 l 2
+ 40.4404296875 121.592773438 34.3759765625 122.87109375 28.494140625 122.455078125 c 0
+ 18.6904296875 121.762695312 9.3955078125 116.365234375 4.1103515625 107.206054688 c 0
+ -4.3486328125 92.5458984375 0.66796875 73.798828125 15.314453125 65.333984375 c 2
+ 145.83984375 -10.099609375 l 1
+ 240.00390625 -64.5224609375 l 2
+ 244.657226562 -67.2109375 249.935546875 -68.626953125 255.307617188 -68.6279296875 c 2
+ 255.315429688 -68.6259765625 l 2
+ 259.098632812 -68.625 262.8203125 -67.88671875 266.32421875 -66.5322265625 c 0
+ 267.799804688 -65.9609375 269.24609375 -65.3115234375 270.619140625 -64.5185546875 c 2
+ 495.299804688 65.333984375 l 2
+ 509.946289062 73.798828125 514.963867188 92.546875 506.50390625 107.206054688 c 0
+ 500.690429688 117.28125 490.0234375 122.803710938 479.166992188 122.520507812 c 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 30 subtable" degree smallI
+MultipleSubs2: "Multiple Substitution lookup 7 subtable" degree smallI
+EndChar
+
+StartChar: epsilon
+Encoding: 258 603 5
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.156 61.2959<480.454 509.725>
+VStem: 0 61.2949<221.728 250.996 639.501 668.771>
+LayerCount: 2
+Fore
+SplineSet
+30.6484375 670.149414062 m 0
+ 13.72265625 670.149414062 0 656.426757812 0 639.500976562 c 2
+ 0 379.8046875 l 2
+ 0 362.877929688 13.72265625 349.15625 30.6484375 349.15625 c 2
+ 480.454101562 349.15625 l 2
+ 497.380859375 349.15625 511.102539062 362.877929688 511.102539062 379.8046875 c 0
+ 511.102539062 396.73046875 497.380859375 410.453125 480.454101562 410.452148438 c 2
+ 61.294921875 410.452148438 l 1
+ 61.294921875 639.500976562 l 2
+ 61.294921875 656.426757812 47.5751953125 670.149414062 30.6484375 670.149414062 c 0
+30.6484375 252.377929688 m 1
+ 13.72265625 252.377929688 0 238.65625 0 221.729492188 c 2
+ 0 176.173828125 l 1
+ 0 169.948242188 l 1
+ 0 91.890625 l 1
+ 0 91.87109375 l 2
+ 0 89.193359375 0.3486328125 86.5244140625 1.041015625 83.9375 c 0
+ 1.734375 81.3515625 2.7646484375 78.8662109375 4.103515625 76.5478515625 c 0
+ 6.7939453125 71.8896484375 10.6630859375 68.021484375 15.3212890625 65.33203125 c 2
+ 101.698242188 15.4599609375 l 1
+ 122.80859375 3.271484375 l 1
+ 240.211914062 -64.5068359375 l 1
+ 240.227539062 -64.5205078125 l 2
+ 242.545898438 -65.8603515625 245.030273438 -66.8916015625 247.6171875 -67.5849609375 c 0
+ 250.204101562 -68.27734375 252.870117188 -68.62890625 255.547851562 -68.6279296875 c 0
+ 260.926757812 -68.6279296875 266.2109375 -67.2119140625 270.869140625 -64.5224609375 c 2
+ 495.78125 65.326171875 l 2
+ 510.442382812 73.7900390625 515.46484375 92.541015625 506.997070312 107.200195312 c 0
+ 498.532226562 121.85546875 479.790039062 126.873046875 465.133789062 118.411132812 c 2
+ 286.198242188 15.103515625 l 1
+ 255.552734375 -2.58984375 l 1
+ 224.904296875 15.107421875 l 1
+ 153.45703125 56.3525390625 l 1
+ 132.344726562 68.541015625 l 1
+ 91.943359375 91.8681640625 l 1
+ 61.298828125 109.561523438 l 1
+ 61.298828125 144.952148438 l 1
+ 61.298828125 169.943359375 l 1
+ 61.298828125 176.170898438 l 1
+ 61.298828125 221.727539062 l 2
+ 61.2998046875 238.653320312 47.5771484375 252.374023438 30.650390625 252.374023438 c 1
+ 30.6484375 252.377929688 l 1
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 31 subtable" degree epsilon
+MultipleSubs2: "Multiple Substitution lookup 8 subtable" degree epsilon
+EndChar
+
+StartChar: uni028A
+Encoding: 0 0 6
+Width: 449
+VWidth: 824
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+EndChar
+
+StartChar: schwa
+Encoding: 259 601 7
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.152 61.2959<1.38862 30.6582 480.453 509.722> 713.957 20G<224.908 286.202>
+LayerCount: 2
+Fore
+SplineSet
+255.555664062 800 m 6
+ 250.177734375 799.999023438 244.89453125 798.583007812 240.237304688 795.89453125 c 6
+ 145.98046875 741.47265625 l 5
+ 15.3291015625 666.041992188 l 6
+ 0.66796875 657.577148438 -4.353515625 638.829101562 4.1142578125 624.169921875 c 4
+ 12.5791015625 609.513671875 31.3203125 604.494140625 45.9765625 612.956054688 c 6
+ 176.627929688 688.387695312 l 5
+ 224.908203125 716.263671875 l 5
+ 255.555664062 733.95703125 l 5
+ 286.202148438 716.263671875 l 5
+ 334.483398438 688.387695312 l 5
+ 465.134765625 612.956054688 l 6
+ 479.791015625 604.494140625 498.532226562 609.513671875 506.99609375 624.169921875 c 4
+ 515.463867188 638.829101562 510.442382812 657.577148438 495.78125 666.041992188 c 6
+ 270.881835938 795.889648438 l 5
+ 269.508789062 796.68359375 268.059570312 797.333007812 266.583984375 797.903320312 c 4
+ 263.076171875 799.2578125 259.348632812 799.997070312 255.561523438 799.998046875 c 6
+ 255.555664062 800 l 6
+30.658203125 410.448242188 m 6
+ 13.732421875 410.44921875 0.0107421875 396.7265625 0.0107421875 379.80078125 c 4
+ 0.0107421875 362.874023438 13.732421875 349.15234375 30.658203125 349.15234375 c 6
+ 480.453125 349.15234375 l 6
+ 497.37890625 349.15234375 511.099609375 362.874023438 511.099609375 379.80078125 c 4
+ 511.099609375 396.7265625 497.37890625 410.44921875 480.453125 410.448242188 c 6
+ 30.658203125 410.448242188 l 6
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 33 subtable" degree schwa
+MultipleSubs2: "Multiple Substitution lookup 10 subtable" degree schwa
+EndChar
+
+StartChar: i
+Encoding: 105 105 8
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.153 61.2959<480.463 509.733>
+VStem: 0 61.3008<221.72 250.989>
+LayerCount: 2
+Fore
+SplineSet
+255.552734375 800 m 2
+ 255.55078125 799.998046875 l 2
+ 250.170898438 799.998046875 244.883789062 798.581054688 240.224609375 795.890625 c 2
+ 125.76171875 729.8046875 l 1
+ 15.34375 666.052734375 l 1
+ 15.322265625 666.041015625 l 2
+ 13.0029296875 664.702148438 10.8671875 663.065429688 8.97265625 661.171875 c 0
+ 7.080078125 659.278320312 5.44140625 657.146484375 4.103515625 654.828125 c 0
+ 1.4150390625 650.169921875 0 644.883789062 0 639.505859375 c 2
+ 0 379.799804688 l 2
+ 0.0107421875 375.817382812 0.7919921875 371.874023438 2.30859375 368.190429688 c 0
+ 2.330078125 368.140625 2.3359375 368.083984375 2.357421875 368.034179688 c 0
+ 5.4677734375 360.559570312 11.4091796875 354.618164062 18.884765625 351.508789062 c 0
+ 18.931640625 351.48828125 18.9853515625 351.484375 19.033203125 351.463867188 c 0
+ 22.7177734375 349.946289062 26.6630859375 349.162109375 30.6484375 349.153320312 c 2
+ 30.66015625 349.153320312 l 1
+ 480.462890625 349.153320312 l 2
+ 497.389648438 349.153320312 511.111328125 362.874023438 511.111328125 379.80078125 c 4
+ 511.111328125 396.7265625 497.389648438 410.44921875 480.462890625 410.44921875 c 2
+ 61.30078125 410.44921875 l 1
+ 61.30078125 586.419921875 l 1
+ 61.30078125 621.806640625 l 1
+ 91.94921875 639.501953125 l 1
+ 156.412109375 676.720703125 l 1
+ 184.5078125 692.943359375 l 1
+ 270.875 742.806640625 l 2
+ 285.532226562 751.268554688 290.557617188 770.009765625 282.09765625 784.66796875 c 0
+ 278.034179688 791.709960938 271.33984375 796.849609375 263.486328125 798.955078125 c 0
+ 260.899414062 799.6484375 258.231445312 800 255.552734375 800 c 2
+30.6484375 252.368164062 m 1
+ 13.72265625 252.369140625 0 238.647460938 0 221.721679688 c 2
+ 0 176.166992188 l 1
+ 0 169.940429688 l 1
+ 0 91.8857421875 l 1
+ 0 91.8642578125 l 2
+ -0.0009765625 89.1865234375 0.3486328125 86.51953125 1.041015625 83.9326171875 c 0
+ 1.734375 81.3466796875 2.7646484375 78.8603515625 4.103515625 76.5419921875 c 0
+ 6.79296875 71.884765625 10.662109375 68.0166015625 15.3203125 65.3271484375 c 2
+ 101.69921875 15.4560546875 l 1
+ 122.80859375 3.2685546875 l 1
+ 240.2109375 -64.5087890625 l 1
+ 240.228515625 -64.5205078125 l 2
+ 242.547851562 -65.8603515625 245.030273438 -66.892578125 247.6171875 -67.5869140625 c 0
+ 250.204101562 -68.279296875 252.87109375 -68.62890625 255.548828125 -68.6279296875 c 0
+ 260.927734375 -68.6279296875 266.2109375 -67.2138671875 270.869140625 -64.5244140625 c 2
+ 495.78125 65.3212890625 l 2
+ 510.442382812 73.78515625 515.463867188 92.5361328125 506.99609375 107.194335938 c 0
+ 498.53125 121.849609375 479.7890625 126.8671875 465.1328125 118.405273438 c 2
+ 286.19921875 15.0986328125 l 1
+ 255.552734375 -2.5927734375 l 1
+ 224.90234375 15.1025390625 l 1
+ 153.45703125 56.3486328125 l 1
+ 132.345703125 68.5361328125 l 1
+ 91.94140625 91.8623046875 l 1
+ 61.298828125 109.555664062 l 1
+ 61.298828125 144.946289062 l 1
+ 61.298828125 169.936523438 l 1
+ 61.298828125 176.165039062 l 1
+ 61.298828125 221.719726562 l 2
+ 61.298828125 238.645507812 47.578125 252.3671875 30.65234375 252.366210938 c 1
+ 30.6484375 252.368164062 l 1
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 35 subtable" degree i
+MultipleSubs2: "Multiple Substitution lookup 12 subtable" degree i
+EndChar
+
+StartChar: u
+Encoding: 117 117 9
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.152 61.2969<480.453 509.724> 713.957 20G<224.9 286.197>
+VStem: 0 61.2969<221.724 250.991>
+LayerCount: 2
+Fore
+SplineSet
+255.548828125 800 m 1
+ 255.548828125 799.99609375 l 1
+ 252.87109375 799.99609375 250.204101562 799.645507812 247.6171875 798.953125 c 0
+ 245.030273438 798.258789062 242.547851562 797.228515625 240.228515625 795.888671875 c 2
+ 240.212890625 795.875 l 1
+ 153.849609375 746.017578125 l 1
+ 101.701171875 715.904296875 l 1
+ 15.341796875 666.041015625 l 1
+ 15.3203125 666.03125 l 2
+ 13.0009765625 664.692382812 10.865234375 663.0546875 8.970703125 661.162109375 c 0
+ 7.078125 659.268554688 5.4423828125 657.13671875 4.103515625 654.818359375 c 0
+ 1.4150390625 650.161132812 0 644.874023438 0 639.49609375 c 2
+ 0 379.796875 l 2
+ 0.01171875 375.809570312 0.7919921875 371.861328125 2.310546875 368.17578125 c 0
+ 2.3271484375 368.130859375 2.337890625 368.081054688 2.35546875 368.037109375 c 0
+ 5.4658203125 360.555664062 11.412109375 354.610351562 18.89453125 351.501953125 c 0
+ 18.927734375 351.489257812 18.96484375 351.487304688 18.998046875 351.470703125 c 0
+ 22.6923828125 349.9453125 26.6513671875 349.157226562 30.6484375 349.15234375 c 2
+ 30.69921875 349.15234375 l 1
+ 480.453125 349.15234375 l 2
+ 497.379882812 349.15234375 511.1015625 362.874023438 511.1015625 379.80078125 c 0
+ 511.1015625 396.7265625 497.379882812 410.44921875 480.453125 410.44921875 c 2
+ 61.296875 410.44921875 l 1
+ 61.296875 586.416015625 l 1
+ 61.296875 621.802734375 l 1
+ 91.943359375 639.49609375 l 1
+ 132.34375 662.82421875 l 1
+ 184.5 692.939453125 l 1
+ 224.900390625 716.263671875 l 1
+ 255.55078125 733.95703125 l 1
+ 286.197265625 716.265625 l 1
+ 465.1328125 612.95703125 l 2
+ 479.7890625 604.494140625 498.532226562 609.512695312 506.99609375 624.16796875 c 0
+ 515.463867188 638.827148438 510.442382812 657.575195312 495.78125 666.0390625 c 2
+ 270.869140625 795.89453125 l 2
+ 266.2109375 798.583984375 260.927734375 800 255.548828125 800 c 1
+30.64453125 252.368164062 m 0
+ 13.7275390625 252.366210938 0.01171875 238.659179688 0 221.741210938 c 2
+ 0 200.711914062 l 1
+ 0 91.8701171875 l 2
+ 0 91.8544921875 0.00390625 91.837890625 0.00390625 91.8212890625 c 0
+ 0.0263671875 88.755859375 0.5078125 85.7109375 1.43359375 82.7880859375 c 0
+ 1.5185546875 82.515625 1.6162109375 82.248046875 1.708984375 81.9775390625 c 0
+ 2.66796875 79.1279296875 4.0400390625 76.435546875 5.783203125 73.9853515625 c 0
+ 5.859375 73.880859375 5.9443359375 73.783203125 6.021484375 73.6787109375 c 0
+ 7.765625 71.3515625 9.8330078125 69.28515625 12.16015625 67.5400390625 c 0
+ 12.5546875 67.236328125 12.9775390625 66.9736328125 13.384765625 66.6865234375 c 0
+ 14.0302734375 66.232421875 14.6416015625 65.728515625 15.326171875 65.3330078125 c 2
+ 240.2265625 -64.5166015625 l 2
+ 254.88671875 -72.9814453125 273.634765625 -67.9560546875 282.095703125 -53.2939453125 c 0
+ 290.5546875 -38.6357421875 285.532226562 -19.896484375 270.875 -11.4345703125 c 2
+ 140.224609375 64.0009765625 l 1
+ 91.943359375 91.8759765625 l 1
+ 61.294921875 109.573242188 l 1
+ 61.29296875 144.959960938 l 1
+ 61.29296875 200.711914062 l 1
+ 61.29296875 221.723632812 l 2
+ 61.291015625 238.649414062 47.5703125 252.369140625 30.64453125 252.368164062 c 0
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 36 subtable" degree u
+MultipleSubs2: "Multiple Substitution lookup 13 subtable" degree u
+EndChar
+
+StartChar: schwa_r
+Encoding: 260 602 10
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.155 61.2969<480.453 509.724>
+VStem: 0 61.2939<221.728 250.996 639.5 668.771>
+LayerCount: 2
+Fore
+SplineSet
+256.553710938 799.983398438 m 4
+ 253.546875 800.08203125 250.537109375 799.737304688 247.62109375 798.956054688 c 4
+ 239.767578125 796.8515625 233.072265625 791.711914062 229.008789062 784.668945312 c 4
+ 220.549804688 770.010742188 225.57421875 751.26953125 240.231445312 742.807617188 c 6
+ 465.134765625 612.958007812 l 6
+ 479.791015625 604.497070312 498.53125 609.516601562 506.99609375 624.170898438 c 4
+ 515.463867188 638.829101562 510.443359375 657.578125 495.783203125 666.04296875 c 6
+ 270.87890625 795.891601562 l 6
+ 267.393554688 797.904296875 263.545898438 799.212890625 259.555664062 799.73828125 c 4
+ 258.557617188 799.870117188 257.555664062 799.951171875 256.553710938 799.983398438 c 4
+30.6484375 670.1484375 m 4
+ 13.7216796875 670.1484375 0 656.426757812 0 639.5 c 6
+ 0 379.803710938 l 6
+ 0 362.877929688 13.7216796875 349.155273438 30.6484375 349.155273438 c 6
+ 480.453125 349.155273438 l 6
+ 497.379882812 349.155273438 511.1015625 362.877929688 511.1015625 379.803710938 c 4
+ 511.1015625 396.73046875 497.379882812 410.452148438 480.453125 410.452148438 c 6
+ 61.2939453125 410.452148438 l 5
+ 61.2939453125 639.5 l 6
+ 61.2939453125 656.426757812 47.57421875 670.1484375 30.6484375 670.1484375 c 4
+30.6484375 252.377929688 m 5
+ 13.72265625 252.377929688 0 238.655273438 0 221.729492188 c 6
+ 0 176.172851562 l 5
+ 0 169.947265625 l 5
+ 0 91.8896484375 l 5
+ 0 91.8701171875 l 6
+ -0.0009765625 89.193359375 0.3486328125 86.5234375 1.0400390625 83.9375 c 4
+ 1.734375 81.3515625 2.7646484375 78.8662109375 4.103515625 76.5478515625 c 4
+ 6.79296875 71.8896484375 10.6630859375 68.021484375 15.3212890625 65.33203125 c 6
+ 101.698242188 15.4599609375 l 5
+ 122.807617188 3.271484375 l 5
+ 240.211914062 -64.5068359375 l 5
+ 240.2265625 -64.5205078125 l 6
+ 242.545898438 -65.8603515625 245.030273438 -66.8916015625 247.6171875 -67.5849609375 c 4
+ 250.203125 -68.27734375 252.870117188 -68.62890625 255.547851562 -68.6279296875 c 4
+ 260.92578125 -68.6279296875 266.2109375 -67.2119140625 270.868164062 -64.5224609375 c 6
+ 495.78125 65.3251953125 l 6
+ 510.44140625 73.7890625 515.463867188 92.541015625 506.99609375 107.200195312 c 4
+ 498.53125 121.85546875 479.7890625 126.873046875 465.1328125 118.411132812 c 6
+ 286.198242188 15.103515625 l 5
+ 255.551757812 -2.58984375 l 5
+ 224.903320312 15.107421875 l 5
+ 153.456054688 56.3525390625 l 5
+ 132.34375 68.541015625 l 5
+ 91.9423828125 91.8681640625 l 5
+ 61.298828125 109.561523438 l 5
+ 61.298828125 144.951171875 l 5
+ 61.298828125 169.943359375 l 5
+ 61.298828125 176.170898438 l 5
+ 61.298828125 221.727539062 l 6
+ 61.298828125 238.653320312 47.576171875 252.374023438 30.650390625 252.373046875 c 5
+ 30.6484375 252.377929688 l 5
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 37 subtable" degree schwa_r
+MultipleSubs2: "Multiple Substitution lookup 14 subtable" degree schwa_r
+Ligature2: "Ligatures subtable" at r
+LCarets2: 1 0
+EndChar
+
+StartChar: openo_r
+Encoding: 261 -1 11
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.158 61.2939<480.454 509.725> 713.957 20G<224.9 286.197>
+VStem: 0 61.2969<62.6084 91.8789 221.729 250.998>
+LayerCount: 2
+Fore
+SplineSet
+255.548828125 800 m 1
+ 255.548828125 799.99609375 l 1
+ 252.87109375 799.99609375 250.205078125 799.645507812 247.618164062 798.953125 c 0
+ 245.03125 798.259765625 242.546875 797.228515625 240.228515625 795.888671875 c 2
+ 240.212890625 795.875 l 1
+ 153.850585938 746.017578125 l 1
+ 101.701171875 715.90625 l 1
+ 15.3427734375 666.043945312 l 1
+ 15.3212890625 666.033203125 l 2
+ 13.0009765625 664.694335938 10.8662109375 663.05859375 8.9716796875 661.165039062 c 0
+ 7.0791015625 659.271484375 5.44140625 657.138671875 4.103515625 654.819335938 c 0
+ 1.4150390625 650.162109375 0 644.876953125 0 639.499023438 c 2
+ 0 379.801757812 l 2
+ 0.01171875 375.815429688 0.79296875 371.868164062 2.3115234375 368.182617188 c 0
+ 2.328125 368.137695312 2.3369140625 368.087890625 2.3544921875 368.04296875 c 0
+ 5.4658203125 360.5625 11.412109375 354.6171875 18.89453125 351.5078125 c 0
+ 18.927734375 351.49609375 18.96484375 351.4921875 18.9990234375 351.475585938 c 0
+ 22.693359375 349.951171875 26.6513671875 349.163085938 30.6484375 349.158203125 c 2
+ 30.6982421875 349.158203125 l 1
+ 480.454101562 349.158203125 l 2
+ 497.379882812 349.157226562 511.102539062 362.877929688 511.102539062 379.803710938 c 0
+ 511.102539062 396.73046875 497.379882812 410.452148438 480.454101562 410.452148438 c 2
+ 61.296875 410.452148438 l 1
+ 61.296875 586.41796875 l 1
+ 61.296875 621.803710938 l 1
+ 91.943359375 639.499023438 l 1
+ 132.342773438 662.826171875 l 1
+ 184.500976562 692.940429688 l 1
+ 224.900390625 716.263671875 l 1
+ 255.55078125 733.95703125 l 1
+ 286.197265625 716.266601562 l 1
+ 465.1328125 612.958007812 l 2
+ 479.7890625 604.49609375 498.532226562 609.514648438 506.997070312 624.168945312 c 0
+ 515.46484375 638.828125 510.442382812 657.578125 495.78125 666.041992188 c 2
+ 270.870117188 795.89453125 l 2
+ 266.211914062 798.583984375 260.927734375 800 255.548828125 800 c 1
+30.6484375 252.375976562 m 0
+ 13.72265625 252.375976562 -0 238.655273438 0 221.729492188 c 2
+ 0 91.87890625 l 2
+ -0 74.9521484375 13.72265625 61.23046875 30.6484375 61.23046875 c 0
+ 47.5751953125 61.23046875 61.294921875 74.9521484375 61.294921875 91.87890625 c 2
+ 61.294921875 221.729492188 l 2
+ 61.294921875 238.655273438 47.5751953125 252.375976562 30.6484375 252.375976562 c 0
+479.462890625 122.5078125 m 0
+ 478.4609375 122.474609375 477.458984375 122.393554688 476.4609375 122.26171875 c 0
+ 472.470703125 121.73828125 468.623046875 120.432617188 465.13671875 118.421875 c 2
+ 240.232421875 -11.4267578125 l 2
+ 225.568359375 -19.888671875 220.543945312 -38.638671875 229.010742188 -53.298828125 c 0
+ 237.474609375 -67.958984375 256.221679688 -72.98046875 270.880859375 -64.5146484375 c 2
+ 495.78515625 65.3359375 l 2
+ 510.439453125 73.80078125 515.459960938 92.541015625 506.999023438 107.197265625 c 0
+ 502.935546875 114.235351562 496.244140625 119.37109375 488.395507812 121.475585938 c 0
+ 485.479492188 122.2578125 482.469726562 122.604492188 479.462890625 122.5078125 c 0
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 40 subtable" degree openo_r
+MultipleSubs2: "Multiple Substitution lookup 17 subtable" degree openo_r
+Ligature2: "Ligatures subtable" openo r
+LCarets2: 1 0
+EndChar
+
+StartChar: scripta_r
+Encoding: 262 -1 12
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.156 61.2969<1.38871 30.6592 480.454 509.722> 713.957 20G<224.908 286.202>
+LayerCount: 2
+Fore
+SplineSet
+255.556640625 800 m 2
+ 250.178710938 799.999023438 244.895507812 798.583007812 240.237304688 795.89453125 c 2
+ 145.981445312 741.47265625 l 1
+ 15.3291015625 666.043945312 l 2
+ 0.6689453125 657.580078125 -4.353515625 638.831054688 4.1142578125 624.171875 c 0
+ 12.578125 609.516601562 31.3193359375 604.49609375 45.9755859375 612.958984375 c 2
+ 176.627929688 688.389648438 l 1
+ 224.908203125 716.263671875 l 1
+ 255.556640625 733.95703125 l 1
+ 286.202148438 716.263671875 l 1
+ 334.482421875 688.389648438 l 1
+ 465.134765625 612.958984375 l 2
+ 479.791015625 604.49609375 498.532226562 609.516601562 506.99609375 624.171875 c 0
+ 515.463867188 638.831054688 510.44140625 657.580078125 495.78125 666.043945312 c 2
+ 270.881835938 795.889648438 l 2
+ 269.5078125 796.68359375 268.059570312 797.333007812 266.583007812 797.903320312 c 0
+ 263.075195312 799.2578125 259.349609375 799.997070312 255.5625 799.998046875 c 2
+ 255.556640625 800 l 2
+30.6591796875 410.453125 m 2
+ 13.7333984375 410.453125 0.0107421875 396.73046875 0.0107421875 379.8046875 c 0
+ 0.0107421875 362.877929688 13.7333984375 349.15625 30.6591796875 349.15625 c 2
+ 480.454101562 349.15625 l 2
+ 497.379882812 349.15625 511.099609375 362.877929688 511.099609375 379.8046875 c 0
+ 511.099609375 396.73046875 497.379882812 410.453125 480.454101562 410.453125 c 2
+ 30.6591796875 410.453125 l 2
+479.6328125 122.514648438 m 2
+ 474.693359375 122.385742188 469.71484375 121.057617188 465.134765625 118.413085938 c 2
+ 334.482421875 42.984375 l 1
+ 286.202148438 15.107421875 l 1
+ 255.556640625 -2.5849609375 l 1
+ 224.908203125 15.107421875 l 1
+ 176.627929688 42.984375 l 1
+ 45.9755859375 118.413085938 l 2
+ 40.4794921875 121.586914062 34.4091796875 122.865234375 28.521484375 122.44921875 c 0
+ 18.708984375 121.756835938 9.404296875 116.359375 4.1142578125 107.200195312 c 0
+ -4.353515625 92.541015625 0.6689453125 73.7939453125 15.3291015625 65.330078125 c 2
+ 145.981445312 -10.1015625 l 1
+ 240.237304688 -64.5224609375 l 2
+ 244.895507812 -67.2109375 250.178710938 -68.626953125 255.556640625 -68.6279296875 c 2
+ 255.563476562 -68.6259765625 l 2
+ 259.350585938 -68.625 263.075195312 -67.88671875 266.583007812 -66.5322265625 c 0
+ 268.059570312 -65.9609375 269.508789062 -65.3115234375 270.881835938 -64.5185546875 c 2
+ 495.78125 65.330078125 l 2
+ 510.442382812 73.7939453125 515.46484375 92.541015625 506.997070312 107.200195312 c 0
+ 501.177734375 117.276367188 490.5 122.797851562 479.6328125 122.514648438 c 2
+EndSplineSet
+Validated: 37
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 41 subtable" degree scripta_r
+MultipleSubs2: "Multiple Substitution lookup 18 subtable" degree scripta_r
+Ligature2: "Ligatures subtable" scripta r
+EndChar
+
+StartChar: smallI_r
+Encoding: 263 -1 13
+Width: 449
+VWidth: 824
+Flags: W
+HStem: -68.6611 21G<249.901 258.358> 349.153 61.2959<61.3008 509.733> 780 20G<255.551 256.892> 780 20G<255.551 256.892>
+VStem: 0 61.3008<62.603 91.8721 221.722 250.989 410.449 621.807>
+LayerCount: 2
+Fore
+SplineSet
+255.552734375 800 m 2xe8
+ 258.231445312 800 260.899414062 799.6484375 263.486328125 798.955078125 c 0
+ 271.33984375 796.849609375 278.034179688 791.709960938 282.09765625 784.66796875 c 0
+ 290.557617188 770.009765625 285.534179688 751.268554688 270.876953125 742.806640625 c 2
+ 184.5078125 692.943359375 l 1
+ 156.412109375 676.720703125 l 1
+ 91.94921875 639.501953125 l 1
+ 61.30078125 621.806640625 l 1
+ 61.30078125 586.419921875 l 1
+ 61.30078125 410.44921875 l 1
+ 480.462890625 410.44921875 l 2
+ 497.389648438 410.44921875 511.111328125 396.7265625 511.111328125 379.80078125 c 4
+ 511.111328125 362.874023438 497.389648438 349.153320312 480.462890625 349.153320312 c 2
+ 30.66015625 349.153320312 l 1
+ 30.6484375 349.153320312 l 2
+ 26.6630859375 349.162109375 22.7177734375 349.946289062 19.033203125 351.463867188 c 0
+ 18.9853515625 351.484375 18.93359375 351.48828125 18.88671875 351.508789062 c 0
+ 11.4111328125 354.618164062 5.4677734375 360.559570312 2.357421875 368.034179688 c 0
+ 2.3369140625 368.083984375 2.330078125 368.140625 2.30859375 368.190429688 c 0
+ 0.7919921875 371.874023438 0.0107421875 375.818359375 0 379.801757812 c 2
+ 0 639.5078125 l 2
+ 0 644.885742188 1.4150390625 650.169921875 4.103515625 654.828125 c 0
+ 5.44140625 657.146484375 7.080078125 659.280273438 8.97265625 661.173828125 c 0
+ 10.8671875 663.067382812 13.0029296875 664.702148438 15.322265625 666.041015625 c 2
+ 15.34375 666.052734375 l 1
+ 125.76171875 729.8046875 l 1
+ 240.224609375 795.890625 l 2
+ 244.883789062 798.581054688 250.170898438 799.998046875 255.55078125 799.998046875 c 2
+ 255.552734375 800 l 2xe8
+30.6484375 252.368164062 m 0
+ 47.5625 252.368164062 61.2958984375 238.63671875 61.296875 221.721679688 c 2
+ 61.294921875 91.8720703125 l 1
+ 61.294921875 74.9580078125 47.5625 61.224609375 30.6484375 61.2236328125 c 0
+ 13.7333984375 61.2236328125 0 74.95703125 0 91.8720703125 c 2
+ 0 91.8720703125 0.0009765625 221.721679688 0 221.721679688 c 1
+ 0.0009765625 238.63671875 13.734375 252.368164062 30.6484375 252.368164062 c 0
+476.462890625 122.256835938 m 0
+ 477.782226562 122.430664062 479.077148438 122.551757812 480.444335938 122.551757812 c 0
+ 491.791992188 122.551757812 501.708007812 116.37109375 507.005859375 107.194335938 c 0
+ 509.604492188 102.693359375 511.14453125 97.4580078125 511.14453125 91.890625 c 0
+ 511.14453125 80.54296875 504.962890625 70.626953125 495.787109375 65.3291015625 c 2
+ 495.787109375 65.3291015625 270.865234375 -64.5751953125 270.87890625 -64.5224609375 c 1
+ 266.377929688 -67.12109375 261.141601562 -68.6611328125 255.575195312 -68.6611328125 c 0
+ 244.227539062 -68.6611328125 234.311523438 -62.4794921875 229.013671875 -53.3037109375 c 0
+ 226.415039062 -48.8017578125 224.875 -43.56640625 224.875 -37.9990234375 c 0
+ 224.875 -26.6513671875 231.0546875 -16.736328125 240.23046875 -11.4384765625 c 2
+ 240.23046875 -11.4384765625 465.203125 118.43359375 465.138671875 118.413085938 c 1
+ 468.53515625 120.374023438 472.407226562 121.723632812 476.462890625 122.256835938 c 0
+EndSplineSet
+Validated: 33
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 42 subtable" degree smallI_r
+MultipleSubs2: "Multiple Substitution lookup 19 subtable" degree smallI_r
+Ligature2: "Ligatures subtable" smallI r
+LCarets2: 1 0
+EndChar
+
+StartChar: e_smallI
+Encoding: 264 -1 14
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.152 61.3223<1.38253 30.6387 480.476 509.733>
+LayerCount: 2
+Fore
+SplineSet
+255.571289062 800 m 0
+ 250.193359375 800 244.91015625 798.587890625 240.251953125 795.899414062 c 2
+ 15.3330078125 666.055664062 l 2
+ 0.677734375 657.595703125 -4.3505859375 638.845703125 4.1025390625 624.177734375 c 0
+ 12.5556640625 609.508789062 31.2890625 604.4765625 45.9443359375 612.9375 c 2
+ 270.864257812 742.778320312 l 2
+ 285.51953125 751.239257812 290.546875 769.98828125 282.09375 784.657226562 c 0
+ 276.625976562 794.146484375 266.515625 799.995117188 255.571289062 800 c 0
+30.638671875 410.474609375 m 2
+ 13.7197265625 410.473632812 0.0048828125 396.74609375 0.0048828125 379.8125 c 0
+ 0.005859375 362.87890625 13.720703125 349.15234375 30.638671875 349.15234375 c 2
+ 480.475585938 349.15234375 l 2
+ 497.39453125 349.151367188 511.110351562 362.87890625 511.110351562 379.8125 c 0
+ 511.111328125 396.747070312 497.395507812 410.475585938 480.475585938 410.474609375 c 2
+ 30.638671875 410.474609375 l 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 43 subtable" degree e_smallI
+MultipleSubs2: "Multiple Substitution lookup 20 subtable" degree e_smallI
+Ligature2: "Ligatures subtable" e smallI
+EndChar
+
+StartChar: a_smallI
+Encoding: 265 -1 15
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.152 61.3223<1.37757 30.6338 480.471 509.729>
+LayerCount: 2
+Fore
+SplineSet
+255.540039062 800 m 0
+ 244.595703125 799.994140625 234.484375 794.146484375 229.016601562 784.657226562 c 0
+ 220.563476562 769.98828125 225.591796875 751.239257812 240.247070312 742.778320312 c 2
+ 465.165039062 612.9375 l 2
+ 479.8203125 604.475585938 498.555664062 609.5078125 507.008789062 624.177734375 c 0
+ 515.4609375 638.846679688 510.432617188 657.595703125 495.776367188 666.055664062 c 2
+ 270.858398438 795.899414062 l 2
+ 266.200195312 798.587890625 260.916992188 800.001953125 255.540039062 800 c 0
+30.6337890625 410.474609375 m 2
+ 13.71484375 410.473632812 -0.0009765625 396.74609375 0 379.8125 c 0
+ 0.0009765625 362.87890625 13.71484375 349.15234375 30.6337890625 349.15234375 c 2
+ 480.470703125 349.15234375 l 2
+ 497.389648438 349.151367188 511.10546875 362.87890625 511.106445312 379.8125 c 0
+ 511.106445312 396.747070312 497.390625 410.475585938 480.470703125 410.474609375 c 2
+ 30.6337890625 410.474609375 l 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 44 subtable" degree a_smallI
+MultipleSubs2: "Multiple Substitution lookup 21 subtable" degree a_smallI
+Ligature2: "Ligatures subtable" a smallI
+EndChar
+
+StartChar: openo_smallI
+Encoding: 266 -1 16
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.126 61.3223<1.38263 30.6406 480.478 509.733>
+LayerCount: 2
+Fore
+SplineSet
+30.640625 410.448242188 m 2
+ 13.720703125 410.448242188 0.0048828125 396.720703125 0.0048828125 379.786132812 c 0
+ 0.005859375 362.852539062 13.7216796875 349.125 30.640625 349.125976562 c 2
+ 480.477539062 349.125976562 l 2
+ 497.395507812 349.126953125 511.110351562 362.853515625 511.110351562 379.786132812 c 0
+ 511.111328125 396.719726562 497.396484375 410.447265625 480.477539062 410.448242188 c 2
+ 30.640625 410.448242188 l 2
+30.6259765625 122.5390625 m 2
+ 19.681640625 122.53515625 9.5712890625 116.686523438 4.1025390625 107.198242188 c 0
+ -4.3505859375 92.5302734375 0.677734375 73.7802734375 15.3330078125 65.3203125 c 2
+ 240.251953125 -64.521484375 l 2
+ 254.907226562 -72.982421875 273.640625 -67.94921875 282.09375 -53.28125 c 0
+ 290.548828125 -38.61328125 285.520507812 -19.8623046875 270.864257812 -11.4013671875 c 2
+ 45.9443359375 118.438476562 l 2
+ 41.2861328125 121.126953125 36.0029296875 122.541992188 30.6259765625 122.5390625 c 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 45 subtable" degree openo_smallI
+MultipleSubs2: "Multiple Substitution lookup 22 subtable" degree openo_smallI
+Ligature2: "Ligatures subtable" openo smallI
+EndChar
+
+StartChar: a_upsilon
+Encoding: 267 -1 17
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.126 61.3223<1.37757 30.6338 480.471 509.729>
+LayerCount: 2
+Fore
+SplineSet
+30.6337890625 410.448242188 m 2
+ 13.71484375 410.447265625 -0.0009765625 396.719726562 0 379.786132812 c 0
+ 0.0009765625 362.853515625 13.71484375 349.126953125 30.6337890625 349.125976562 c 2
+ 480.470703125 349.125976562 l 2
+ 497.389648438 349.125 511.10546875 362.852539062 511.106445312 379.786132812 c 0
+ 511.106445312 396.720703125 497.390625 410.448242188 480.470703125 410.448242188 c 2
+ 30.6337890625 410.448242188 l 2
+480.483398438 122.5390625 m 0
+ 475.106445312 122.541015625 469.823242188 121.126953125 465.165039062 118.438476562 c 2
+ 240.247070312 -11.4013671875 l 2
+ 225.591796875 -19.8623046875 220.563476562 -38.611328125 229.016601562 -53.2802734375 c 0
+ 237.469726562 -67.94921875 256.203125 -72.982421875 270.858398438 -64.5224609375 c 2
+ 495.776367188 65.3193359375 l 2
+ 510.432617188 73.779296875 515.4609375 92.529296875 507.008789062 107.198242188 c 0
+ 501.540039062 116.6875 491.428710938 122.53515625 480.483398438 122.5390625 c 0
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 46 subtable" degree a_upsilon
+MultipleSubs2: "Multiple Substitution lookup 23 subtable" degree a_upsilon
+Ligature2: "Ligatures subtable" a upsilon
+EndChar
+
+StartChar: o_upsilon
+Encoding: 268 -1 18
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.158 61.2939<480.452 509.722> 713.957 20G<224.901 286.196>
+VStem: 0.00195312 61.2949<221.728 250.996>
+LayerCount: 2
+Fore
+SplineSet
+255.549804688 800 m 1
+ 255.549804688 799.99609375 l 1
+ 252.872070312 799.99609375 250.206054688 799.645507812 247.619140625 798.953125 c 0
+ 245.032226562 798.259765625 242.547851562 797.228515625 240.229492188 795.888671875 c 2
+ 240.211914062 795.875 l 1
+ 153.8515625 746.017578125 l 1
+ 101.700195312 715.90625 l 1
+ 15.3427734375 666.043945312 l 1
+ 15.3212890625 666.033203125 l 2
+ 13.0009765625 664.694335938 10.8662109375 663.05859375 8.9716796875 661.165039062 c 0
+ 7.0791015625 659.271484375 5.44140625 657.138671875 4.103515625 654.8203125 c 0
+ 1.4150390625 650.162109375 0.001953125 644.876953125 0.001953125 639.499023438 c 2
+ 0.001953125 379.801757812 l 2
+ 0.013671875 375.815429688 0.794921875 371.868164062 2.3134765625 368.182617188 c 0
+ 2.330078125 368.137695312 2.3388671875 368.087890625 2.3564453125 368.043945312 c 0
+ 5.4677734375 360.5625 11.412109375 354.6171875 18.89453125 351.508789062 c 0
+ 18.927734375 351.49609375 18.966796875 351.4921875 19.0009765625 351.475585938 c 0
+ 22.6953125 349.951171875 26.6513671875 349.163085938 30.6484375 349.158203125 c 2
+ 30.6982421875 349.158203125 l 1
+ 480.452148438 349.158203125 l 2
+ 497.377929688 349.158203125 511.100585938 362.877929688 511.099609375 379.803710938 c 0
+ 511.100585938 396.73046875 497.377929688 410.452148438 480.452148438 410.452148438 c 2
+ 61.296875 410.452148438 l 1
+ 61.296875 586.41796875 l 1
+ 61.296875 621.803710938 l 1
+ 91.9453125 639.499023438 l 1
+ 132.344726562 662.827148438 l 1
+ 184.5 692.940429688 l 1
+ 224.901367188 716.263671875 l 1
+ 255.549804688 733.95703125 l 1
+ 286.196289062 716.266601562 l 1
+ 465.130859375 612.958007812 l 2
+ 479.787109375 604.49609375 498.530273438 609.514648438 506.994140625 624.168945312 c 0
+ 515.461914062 638.828125 510.440429688 657.578125 495.779296875 666.041992188 c 2
+ 270.87109375 795.89453125 l 2
+ 266.212890625 798.583984375 260.928710938 800 255.549804688 800 c 1
+30.6484375 252.377929688 m 1
+ 13.72265625 252.377929688 0 238.65625 0 221.729492188 c 2
+ 0 176.173828125 l 1
+ 0 169.948242188 l 1
+ 0 91.890625 l 1
+ 0 91.87109375 l 2
+ -0.0009765625 89.193359375 0.3486328125 86.5244140625 1.0400390625 83.9375 c 0
+ 1.734375 81.3515625 2.7646484375 78.8662109375 4.103515625 76.5478515625 c 0
+ 6.79296875 71.8896484375 10.6630859375 68.021484375 15.3212890625 65.33203125 c 2
+ 101.698242188 15.4599609375 l 1
+ 122.80859375 3.271484375 l 1
+ 240.211914062 -64.5068359375 l 1
+ 240.227539062 -64.5205078125 l 2
+ 242.545898438 -65.8603515625 245.030273438 -66.8916015625 247.6171875 -67.5849609375 c 0
+ 250.204101562 -68.27734375 252.870117188 -68.62890625 255.547851562 -68.6279296875 c 0
+ 260.926757812 -68.6279296875 266.2109375 -67.2119140625 270.869140625 -64.5224609375 c 2
+ 495.78125 65.326171875 l 2
+ 510.442382812 73.7900390625 515.463867188 92.541015625 506.997070312 107.200195312 c 0
+ 498.532226562 121.85546875 479.7890625 126.873046875 465.1328125 118.411132812 c 2
+ 286.198242188 15.103515625 l 1
+ 255.551757812 -2.58984375 l 1
+ 224.904296875 15.107421875 l 1
+ 153.456054688 56.3525390625 l 1
+ 132.344726562 68.541015625 l 1
+ 91.9423828125 91.8681640625 l 1
+ 61.298828125 109.561523438 l 1
+ 61.298828125 144.952148438 l 1
+ 61.298828125 169.943359375 l 1
+ 61.298828125 176.170898438 l 1
+ 61.298828125 221.727539062 l 2
+ 61.298828125 238.654296875 47.576171875 252.374023438 30.650390625 252.374023438 c 1
+ 30.6484375 252.377929688 l 1
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 47 subtable" degree o_upsilon
+MultipleSubs2: "Multiple Substitution lookup 24 subtable" degree o_upsilon
+Ligature2: "Ligatures subtable" o upsilon
+EndChar
+
+StartChar: epsilon_r
+Encoding: 269 -1 19
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.156 61.2969<61.2949 509.728> 650.149 20G<22.1855 39.1118>
+VStem: 0 61.2949<62.6084 250.998 410.453 668.772>
+LayerCount: 2
+Fore
+SplineSet
+30.6484375 670.149414062 m 4
+ 47.5751953125 670.149414062 61.294921875 656.427734375 61.294921875 639.500976562 c 6
+ 61.294921875 410.453125 l 5
+ 480.458007812 410.453125 l 6
+ 497.383789062 410.453125 511.106445312 396.73046875 511.106445312 379.8046875 c 4
+ 511.106445312 362.877929688 497.383789062 349.15625 480.458007812 349.15625 c 6
+ 30.6484375 349.15625 l 6
+ 13.72265625 349.15625 0 362.877929688 0 379.8046875 c 6
+ 0 639.500976562 l 6
+ 0 656.427734375 13.72265625 670.149414062 30.6484375 670.149414062 c 4
+30.6484375 252.375976562 m 4
+ 47.5751953125 252.375976562 61.294921875 238.65625 61.294921875 221.729492188 c 6
+ 61.294921875 91.87890625 l 6
+ 61.294921875 74.953125 47.5751953125 61.23046875 30.6484375 61.23046875 c 4
+ 13.72265625 61.23046875 0 74.953125 0 91.87890625 c 6
+ 0 221.729492188 l 6
+ 0 238.65625 13.72265625 252.375976562 30.6484375 252.375976562 c 4
+479.46484375 122.5078125 m 4
+ 482.471679688 122.60546875 485.481445312 122.258789062 488.397460938 121.4765625 c 4
+ 496.24609375 119.37109375 502.9375 114.235351562 507.000976562 107.198242188 c 4
+ 515.461914062 92.5419921875 510.44140625 73.80078125 495.787109375 65.3369140625 c 6
+ 270.881835938 -64.513671875 l 6
+ 256.22265625 -72.98046875 237.475585938 -67.958984375 229.01171875 -53.298828125 c 4
+ 220.544921875 -38.6376953125 225.569335938 -19.888671875 240.233398438 -11.4267578125 c 6
+ 465.138671875 118.421875 l 6
+ 468.625 120.43359375 472.47265625 121.73828125 476.462890625 122.262695312 c 4
+ 477.4609375 122.393554688 478.462890625 122.474609375 479.46484375 122.5078125 c 4
+EndSplineSet
+Validated: 33
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 48 subtable" degree epsilon_r
+MultipleSubs2: "Multiple Substitution lookup 25 subtable" degree epsilon_r
+Ligature2: "Ligatures subtable" epsilon r
+LCarets2: 1 0
+EndChar
+
+StartChar: m
+Encoding: 109 109 20
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.127 61.3213<1.37729 30.6338 480.476 509.734>
+LayerCount: 2
+Fore
+SplineSet
+30.6337890625 410.448242188 m 2
+ 13.71484375 410.447265625 -0.0009765625 396.719726562 0 379.786132812 c 0
+ 0 362.853515625 13.7158203125 349.126953125 30.6337890625 349.126953125 c 2
+ 480.475585938 349.126953125 l 2
+ 497.39453125 349.125976562 511.110351562 362.852539062 511.111328125 379.786132812 c 0
+ 511.111328125 396.720703125 497.395507812 410.448242188 480.475585938 410.448242188 c 2
+ 30.6337890625 410.448242188 l 2
+255.555664062 252.381835938 m 2
+ 250.177734375 252.381835938 244.893554688 250.965820312 240.236328125 248.27734375 c 2
+ 145.98046875 193.854492188 l 1
+ 15.330078125 118.420898438 l 2
+ 0.6689453125 109.95703125 -4.3525390625 91.205078125 4.1142578125 76.5458984375 c 0
+ 12.5791015625 61.8896484375 31.3203125 56.87109375 45.9765625 65.333984375 c 2
+ 176.627929688 140.766601562 l 1
+ 224.909179688 168.643554688 l 1
+ 255.555664062 186.336914062 l 1
+ 286.202148438 168.643554688 l 1
+ 334.483398438 140.766601562 l 1
+ 465.134765625 65.333984375 l 2
+ 479.791015625 56.87109375 498.532226562 61.8896484375 506.99609375 76.5458984375 c 0
+ 515.463867188 91.205078125 510.442382812 109.95703125 495.78125 118.420898438 c 2
+ 270.8828125 248.272460938 l 1
+ 270.8828125 248.275390625 l 2
+ 269.509765625 249.069335938 268.060546875 249.716796875 266.583984375 250.288085938 c 0
+ 263.076171875 251.642578125 259.348632812 252.381835938 255.561523438 252.381835938 c 2
+ 255.555664062 252.381835938 l 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: n
+Encoding: 110 110 21
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.137 61.3232<1.38253 30.6387 480.476 509.733>
+LayerCount: 2
+Fore
+SplineSet
+30.6259765625 670.149414062 m 0
+ 19.6806640625 670.142578125 9.5703125 664.294921875 4.1025390625 654.805664062 c 0
+ -4.3505859375 640.13671875 0.677734375 621.38671875 15.3330078125 612.92578125 c 2
+ 240.251953125 483.081054688 l 2
+ 254.908203125 474.62109375 273.641601562 479.654296875 282.09375 494.323242188 c 0
+ 290.546875 508.9921875 285.51953125 527.7421875 270.864257812 536.203125 c 2
+ 45.9443359375 666.045898438 l 2
+ 41.2861328125 668.735351562 36.0029296875 670.150390625 30.6259765625 670.149414062 c 0
+30.638671875 410.459960938 m 2
+ 13.7197265625 410.459960938 0.0048828125 396.731445312 0.0048828125 379.797851562 c 0
+ 0.005859375 362.864257812 13.720703125 349.137695312 30.638671875 349.13671875 c 2
+ 480.475585938 349.13671875 l 2
+ 497.39453125 349.135742188 511.110351562 362.86328125 511.110351562 379.797851562 c 0
+ 511.111328125 396.732421875 497.39453125 410.4609375 480.475585938 410.459960938 c 2
+ 30.638671875 410.459960938 l 2
+255.557617188 252.388671875 m 2
+ 250.180664062 252.388671875 244.896484375 250.97265625 240.239257812 248.284179688 c 2
+ 145.984375 193.858398438 l 1
+ 15.3349609375 118.422851562 l 2
+ 0.6748046875 109.958007812 -4.34765625 91.2060546875 4.1201171875 76.5458984375 c 0
+ 12.583984375 61.8896484375 31.3251953125 56.87109375 45.9814453125 65.333984375 c 2
+ 176.630859375 140.76953125 l 1
+ 224.912109375 168.647460938 l 1
+ 255.557617188 186.340820312 l 1
+ 286.204101562 168.647460938 l 1
+ 334.485351562 140.76953125 l 1
+ 465.134765625 65.333984375 l 2
+ 479.791015625 56.87109375 498.532226562 61.8896484375 506.99609375 76.5458984375 c 0
+ 515.463867188 91.2060546875 510.44140625 109.958007812 495.78125 118.422851562 c 2
+ 270.885742188 248.279296875 l 1
+ 270.885742188 248.28125 l 2
+ 269.51171875 249.075195312 268.063476562 249.723632812 266.586914062 250.294921875 c 0
+ 263.079101562 251.649414062 259.3515625 252.388671875 255.564453125 252.388671875 c 2
+ 255.557617188 252.388671875 l 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: eng
+Encoding: 270 331 22
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.138 61.3242<1.37765 30.6338 480.476 509.734>
+VStem: 224.924 61.2656<-67.2493 -37.9648 769.337 798.621>
+LayerCount: 2
+Fore
+SplineSet
+255.557617188 800 m 0
+ 238.638671875 800.000976562 224.922851562 786.271484375 224.923828125 769.336914062 c 2
+ 224.923828125 562.583984375 l 1
+ 224.700195312 562.71484375 l 1
+ 176.46484375 590.588867188 l 1
+ 45.935546875 666.014648438 l 2
+ 31.29296875 674.4765625 12.568359375 669.45703125 4.1123046875 654.802734375 c 0
+ -4.3466796875 640.14453125 0.669921875 621.396484375 15.31640625 612.93359375 c 2
+ 145.846679688 537.505859375 l 1
+ 224.92578125 491.806640625 l 1
+ 224.92578125 410.461914062 l 1
+ 30.6337890625 410.461914062 l 2
+ 13.71484375 410.461914062 -0.0009765625 396.733398438 0 379.798828125 c 0
+ 0.0009765625 362.865234375 13.7158203125 349.138671875 30.6337890625 349.137695312 c 2
+ 480.475585938 349.137695312 l 2
+ 497.39453125 349.137695312 511.110351562 362.864257812 511.111328125 379.798828125 c 0
+ 511.111328125 396.733398438 497.395507812 410.462890625 480.475585938 410.461914062 c 2
+ 286.193359375 410.461914062 l 1
+ 286.193359375 492.084960938 l 1
+ 495.319335938 612.931640625 l 2
+ 509.965820312 621.39453125 514.982421875 640.142578125 506.5234375 654.80078125 c 0
+ 498.067382812 669.455078125 479.342773438 674.474609375 464.700195312 666.012695312 c 2
+ 334.170898438 590.586914062 l 1
+ 286.189453125 562.860351562 l 1
+ 286.189453125 769.336914062 l 2
+ 286.189453125 786.270507812 272.4765625 800 255.557617188 800 c 0
+255.557617188 252.388671875 m 1
+ 255.555664062 252.38671875 l 2
+ 250.177734375 252.385742188 244.893554688 250.969726562 240.236328125 248.28125 c 2
+ 145.981445312 193.864257812 l 1
+ 15.330078125 118.438476562 l 2
+ 0.6689453125 109.975585938 -4.3525390625 91.2275390625 4.115234375 76.5693359375 c 0
+ 12.5791015625 61.9150390625 31.3203125 56.8955078125 45.9765625 65.357421875 c 2
+ 176.627929688 140.783203125 l 1
+ 224.909179688 168.657226562 l 1
+ 225.1328125 168.787109375 l 1
+ 225.1328125 -37.96484375 l 2
+ 225.131835938 -54.8994140625 238.859375 -68.62890625 255.793945312 -68.6279296875 c 0
+ 272.729492188 -68.6279296875 286.45703125 -54.8984375 286.456054688 -37.96484375 c 2
+ 286.456054688 168.51171875 l 1
+ 334.483398438 140.78515625 l 1
+ 465.134765625 65.359375 l 2
+ 479.791015625 56.8974609375 498.532226562 61.9169921875 506.997070312 76.5712890625 c 0
+ 515.463867188 91.2294921875 510.442382812 109.977539062 495.78125 118.440429688 c 2
+ 270.880859375 248.279296875 l 1
+ 270.876953125 248.28125 l 2
+ 269.50390625 249.075195312 268.056640625 249.723632812 266.580078125 250.294921875 c 0
+ 263.073242188 251.649414062 259.345703125 252.388671875 255.55859375 252.388671875 c 2
+ 255.557617188 252.388671875 l 1
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+Ligature2: "Ligatures subtable" n g
+EndChar
+
+StartChar: p
+Encoding: 112 112 23
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.135 61.3242<1.37729 30.6338 480.476 509.734>
+VStem: 224.92 61.2695<-67.2495 -37.9668 221.724 251.008>
+LayerCount: 2
+Fore
+SplineSet
+482.59765625 670.073242188 m 1
+ 476.711914062 670.48828125 470.640625 669.20703125 465.145507812 666.029296875 c 2
+ 240.3359375 536.015625 l 1
+ 240.333984375 536.017578125 l 2
+ 238.9609375 535.223632812 237.67578125 534.291992188 236.443359375 533.297851562 c 0
+ 233.517578125 530.934570312 231.012695312 528.072265625 229.119140625 524.790039062 c 2
+ 229.1171875 524.786132812 l 2
+ 226.428710938 520.124023438 225.013671875 514.836914062 225.010742188 509.455078125 c 2
+ 224.978515625 410.458984375 l 1
+ 30.6337890625 410.458984375 l 2
+ 13.71484375 410.458984375 -0.0009765625 396.729492188 0 379.795898438 c 0
+ 0 362.862304688 13.7158203125 349.135742188 30.6337890625 349.134765625 c 2
+ 224.954101562 349.134765625 l 1
+ 286.21484375 349.134765625 l 1
+ 480.475585938 349.134765625 l 2
+ 497.39453125 349.133789062 511.110351562 362.861328125 511.111328125 379.795898438 c 0
+ 511.111328125 396.73046875 497.395507812 410.459960938 480.475585938 410.458984375 c 2
+ 286.237304688 410.458984375 l 1
+ 286.251953125 456.350585938 l 1
+ 286.264648438 491.76171875 l 1
+ 316.8984375 509.479492188 l 1
+ 365.16015625 537.390625 l 1
+ 495.759765625 612.919921875 l 2
+ 510.41015625 621.392578125 515.4375 640.147460938 506.987304688 654.8125 c 0
+ 501.706054688 663.981445312 492.407226562 669.381835938 482.59765625 670.073242188 c 1
+255.555664062 252.38671875 m 2
+ 238.63671875 252.385742188 224.920898438 238.657226562 224.921875 221.723632812 c 2
+ 224.919921875 -37.966796875 l 2
+ 224.919921875 -54.9013671875 238.63671875 -68.62890625 255.555664062 -68.6279296875 c 0
+ 272.473632812 -68.6279296875 286.188476562 -54.900390625 286.189453125 -37.966796875 c 2
+ 286.189453125 221.723632812 l 2
+ 286.190429688 238.657226562 272.474609375 252.385742188 255.555664062 252.38671875 c 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: b
+Encoding: 98 98 24
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.144 61.3242<1.3772 30.6338 480.471 509.729>
+VStem: 224.92 61.2666<769.339 798.622>
+LayerCount: 2
+Fore
+SplineSet
+255.552734375 800 m 0
+ 238.633789062 800.000976562 224.91796875 786.2734375 224.916992188 769.338867188 c 2
+ 224.919921875 509.650390625 l 1
+ 224.916992188 410.467773438 l 1
+ 30.6337890625 410.467773438 l 2
+ 13.71484375 410.466796875 -0.0009765625 396.73828125 0 379.8046875 c 0
+ 0 362.87109375 13.71484375 349.14453125 30.6337890625 349.143554688 c 2
+ 480.470703125 349.143554688 l 2
+ 497.389648438 349.142578125 511.10546875 362.870117188 511.106445312 379.8046875 c 0
+ 511.106445312 396.739257812 497.390625 410.467773438 480.470703125 410.467773438 c 2
+ 286.186523438 410.467773438 l 1
+ 286.186523438 509.650390625 l 1
+ 286.186523438 769.338867188 l 2
+ 286.185546875 786.272460938 272.470703125 800 255.552734375 800 c 0
+255.540039062 252.395507812 m 2
+ 244.595703125 252.389648438 234.484375 246.541992188 229.016601562 237.052734375 c 0
+ 220.563476562 222.383789062 225.591796875 203.633789062 240.247070312 195.172851562 c 2
+ 465.165039062 65.3291015625 l 2
+ 479.8203125 56.8671875 498.555664062 61.900390625 507.008789062 76.5693359375 c 0
+ 515.461914062 91.2392578125 510.432617188 109.989257812 495.776367188 118.44921875 c 2
+ 270.858398438 248.294921875 l 2
+ 266.200195312 250.983398438 260.916992188 252.3984375 255.540039062 252.395507812 c 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: t
+Encoding: 116 116 25
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.136 61.3242<1.37729 30.6338 480.478 509.734>
+VStem: 224.92 61.2695<-67.2495 -37.9668 221.724 251.009>
+LayerCount: 2
+Fore
+SplineSet
+479.6328125 670.137695312 m 0
+ 474.693359375 670.008789062 469.71484375 668.681640625 465.134765625 666.037109375 c 2
+ 334.483398438 590.600585938 l 1
+ 286.202148438 562.72265625 l 1
+ 255.555664062 545.028320312 l 1
+ 224.909179688 562.72265625 l 1
+ 176.627929688 590.600585938 l 1
+ 45.9765625 666.037109375 l 2
+ 40.48046875 669.2109375 34.41015625 670.48828125 28.5224609375 670.073242188 c 0
+ 18.7099609375 669.379882812 9.4052734375 663.985351562 4.1142578125 654.825195312 c 0
+ -4.3525390625 640.165039062 0.6689453125 621.413085938 15.330078125 612.94921875 c 2
+ 145.98046875 537.510742188 l 1
+ 224.921875 491.927734375 l 1
+ 224.921875 410.459960938 l 1
+ 30.6337890625 410.459960938 l 2
+ 13.71484375 410.459960938 -0.0009765625 396.73046875 0 379.796875 c 0
+ 0 362.86328125 13.7158203125 349.135742188 30.6337890625 349.135742188 c 2
+ 480.477539062 349.135742188 l 2
+ 497.395507812 349.135742188 511.110351562 362.86328125 511.111328125 379.796875 c 0
+ 511.112304688 396.73046875 497.396484375 410.459960938 480.477539062 410.459960938 c 2
+ 286.19140625 410.459960938 l 1
+ 286.19140625 491.927734375 l 1
+ 495.78125 612.94921875 l 2
+ 510.442382812 621.413085938 515.463867188 640.165039062 506.99609375 654.825195312 c 0
+ 501.177734375 664.901367188 490.5 670.421875 479.6328125 670.137695312 c 0
+255.555664062 252.387695312 m 2
+ 238.637695312 252.38671875 224.921875 238.659179688 224.921875 221.7265625 c 2
+ 224.919921875 -37.966796875 l 2
+ 224.919921875 -54.9013671875 238.63671875 -68.62890625 255.555664062 -68.6279296875 c 0
+ 272.473632812 -68.6279296875 286.188476562 -54.900390625 286.189453125 -37.966796875 c 2
+ 286.189453125 221.723632812 l 2
+ 286.190429688 238.658203125 272.474609375 252.38671875 255.555664062 252.387695312 c 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: d
+Encoding: 100 100 26
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.14 61.3242<1.37729 30.6338 480.476 509.734>
+VStem: 224.922 61.2676<769.339 798.622>
+LayerCount: 2
+Fore
+SplineSet
+255.555664062 800 m 0
+ 238.63671875 800.000976562 224.919921875 786.2734375 224.919921875 769.338867188 c 2
+ 224.921875 509.647460938 l 1
+ 224.919921875 410.463867188 l 1
+ 30.6337890625 410.463867188 l 2
+ 13.71484375 410.463867188 -0.0009765625 396.735351562 0 379.80078125 c 0
+ 0 362.8671875 13.7158203125 349.140625 30.6337890625 349.139648438 c 2
+ 480.475585938 349.139648438 l 2
+ 497.39453125 349.138671875 511.110351562 362.866210938 511.111328125 379.80078125 c 0
+ 511.111328125 396.736328125 497.395507812 410.46484375 480.475585938 410.463867188 c 2
+ 286.189453125 410.463867188 l 1
+ 286.189453125 509.647460938 l 1
+ 286.189453125 769.338867188 l 2
+ 286.188476562 786.272460938 272.473632812 800 255.555664062 800 c 0
+255.555664062 252.390625 m 2
+ 250.177734375 252.390625 244.893554688 250.974609375 240.236328125 248.286132812 c 2
+ 145.98046875 193.860351562 l 1
+ 15.330078125 118.423828125 l 2
+ 0.6689453125 109.958984375 -4.3525390625 91.2060546875 4.1142578125 76.5458984375 c 0
+ 12.5791015625 61.8896484375 31.3203125 56.87109375 45.9765625 65.333984375 c 2
+ 176.627929688 140.770507812 l 1
+ 224.909179688 168.6484375 l 1
+ 255.555664062 186.342773438 l 1
+ 286.202148438 168.6484375 l 1
+ 334.483398438 140.770507812 l 1
+ 465.134765625 65.333984375 l 2
+ 479.791015625 56.87109375 498.532226562 61.8896484375 506.99609375 76.5458984375 c 0
+ 515.463867188 91.2060546875 510.442382812 109.958984375 495.78125 118.423828125 c 2
+ 270.8828125 248.28125 l 1
+ 270.8828125 248.283203125 l 2
+ 269.509765625 249.077148438 268.060546875 249.725585938 266.583984375 250.296875 c 0
+ 263.076171875 251.651367188 259.348632812 252.390625 255.561523438 252.390625 c 2
+ 255.555664062 252.390625 l 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: k
+Encoding: 107 107 27
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.143 61.3242<1.3772 30.6338 480.472 509.728>
+VStem: 224.919 61.2695<769.337 798.621>
+LayerCount: 2
+Fore
+SplineSet
+255.552734375 800 m 0
+ 238.633789062 800 224.918945312 786.270507812 224.918945312 769.336914062 c 2
+ 224.918945312 562.728515625 l 1
+ 224.918945312 527.36328125 l 1
+ 224.918945312 509.649414062 l 1
+ 224.918945312 410.466796875 l 1
+ 30.6337890625 410.466796875 l 2
+ 13.7138671875 410.466796875 -0.0009765625 396.737304688 0 379.803710938 c 0
+ 0 362.870117188 13.71484375 349.143554688 30.6337890625 349.142578125 c 2
+ 480.471679688 349.142578125 l 2
+ 497.390625 349.143554688 511.10546875 362.870117188 511.10546875 379.803710938 c 0
+ 511.106445312 396.737304688 497.391601562 410.466796875 480.471679688 410.466796875 c 2
+ 286.186523438 410.466796875 l 1
+ 286.186523438 491.940429688 l 1
+ 316.8671875 509.654296875 l 1
+ 388.087890625 550.768554688 l 1
+ 418.009765625 568.041015625 l 1
+ 495.775390625 612.9375 l 2
+ 510.427734375 621.3984375 515.454101562 640.14453125 507.00390625 654.810546875 c 0
+ 498.549804688 669.475585938 479.8203125 674.506835938 465.166015625 666.048828125 c 2
+ 387.3984375 621.157226562 l 1
+ 357.45703125 603.874023438 l 1
+ 286.188476562 562.73046875 l 1
+ 286.188476562 769.336914062 l 2
+ 286.189453125 786.271484375 272.47265625 800 255.552734375 800 c 0
+255.540039062 252.395507812 m 1
+ 244.594726562 252.388671875 234.484375 246.541015625 229.016601562 237.051757812 c 0
+ 220.563476562 222.3828125 225.591796875 203.6328125 240.247070312 195.171875 c 2
+ 465.166015625 65.328125 l 2
+ 479.822265625 56.8681640625 498.5546875 61.900390625 507.0078125 76.568359375 c 0
+ 515.4609375 91.2373046875 510.43359375 109.987304688 495.778320312 118.448242188 c 2
+ 270.858398438 248.293945312 l 2
+ 266.200195312 250.983398438 260.916992188 252.397460938 255.540039062 252.395507812 c 1
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: g
+Encoding: 103 103 28
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.135 61.3242<1.37729 30.6338 480.476 509.734>
+VStem: 224.922 61.2695<-67.2493 -37.9648>
+LayerCount: 2
+Fore
+SplineSet
+482.592773438 670.073242188 m 2
+ 476.708007812 670.48828125 470.63671875 669.20703125 465.140625 666.029296875 c 2
+ 240.33203125 536.015625 l 1
+ 240.33203125 536.017578125 l 1
+ 238.958007812 535.223632812 237.673828125 534.291992188 236.44140625 533.297851562 c 0
+ 233.514648438 530.934570312 231.010742188 528.072265625 229.1171875 524.790039062 c 2
+ 229.1171875 524.786132812 l 2
+ 226.428710938 520.124023438 225.012695312 514.836914062 225.010742188 509.455078125 c 2
+ 224.978515625 410.458984375 l 1
+ 30.6337890625 410.458984375 l 2
+ 13.71484375 410.458984375 -0.0009765625 396.729492188 0 379.795898438 c 0
+ 0 362.862304688 13.7158203125 349.135742188 30.6337890625 349.134765625 c 2
+ 224.954101562 349.134765625 l 1
+ 286.21484375 349.134765625 l 1
+ 480.475585938 349.134765625 l 2
+ 497.39453125 349.134765625 511.110351562 362.862304688 511.111328125 379.795898438 c 0
+ 511.111328125 396.73046875 497.39453125 410.459960938 480.475585938 410.458984375 c 2
+ 286.237304688 410.458984375 l 1
+ 286.251953125 456.350585938 l 1
+ 286.264648438 491.76171875 l 1
+ 316.8984375 509.479492188 l 1
+ 365.16015625 537.390625 l 1
+ 495.759765625 612.919921875 l 2
+ 510.41015625 621.392578125 515.4375 640.147460938 506.987304688 654.8125 c 0
+ 501.706054688 663.981445312 492.40625 669.381835938 482.59765625 670.073242188 c 2
+ 482.592773438 670.073242188 l 2
+255.555664062 252.38671875 m 1
+ 238.63671875 252.385742188 224.920898438 238.659179688 224.921875 221.725585938 c 2
+ 224.921875 204.009765625 l 1
+ 224.921875 168.64453125 l 1
+ 224.921875 -37.96484375 l 2
+ 224.920898438 -54.8984375 238.635742188 -68.6279296875 255.555664062 -68.6279296875 c 0
+ 272.475585938 -68.62890625 286.192382812 -54.8994140625 286.19140625 -37.96484375 c 2
+ 286.19140625 168.642578125 l 1
+ 357.4609375 127.499023438 l 1
+ 387.40234375 110.215820312 l 1
+ 465.170898438 65.3232421875 l 2
+ 479.825195312 56.8662109375 498.555664062 61.8974609375 507.009765625 76.5615234375 c 0
+ 515.459960938 91.228515625 510.43359375 109.973632812 495.78125 118.434570312 c 2
+ 418.014648438 163.33203125 l 1
+ 388.092773438 180.603515625 l 1
+ 316.870117188 221.71875 l 1
+ 270.926757812 248.244140625 l 1
+ 270.818359375 248.307617188 l 2
+ 266.174804688 250.979492188 260.912109375 252.385742188 255.555664062 252.38671875 c 1
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: d_ezh
+Encoding: 271 -1 29
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.143 61.3242<1.38253 30.6387 480.476 509.733>
+VStem: 224.925 61.2666<769.339 798.622>
+LayerCount: 2
+Fore
+SplineSet
+255.557617188 800 m 0
+ 238.639648438 800.000976562 224.922851562 786.2734375 224.922851562 769.338867188 c 2
+ 224.924804688 509.649414062 l 1
+ 224.922851562 410.466796875 l 1
+ 30.638671875 410.466796875 l 2
+ 13.7197265625 410.466796875 0.0048828125 396.73828125 0.0048828125 379.803710938 c 0
+ 0.005859375 362.87109375 13.720703125 349.143554688 30.638671875 349.142578125 c 2
+ 480.475585938 349.142578125 l 2
+ 497.39453125 349.142578125 511.110351562 362.870117188 511.110351562 379.803710938 c 0
+ 511.111328125 396.739257812 497.395507812 410.467773438 480.475585938 410.466796875 c 2
+ 286.19140625 410.466796875 l 1
+ 286.19140625 509.649414062 l 1
+ 286.19140625 769.338867188 l 2
+ 286.19140625 786.272460938 272.475585938 800 255.557617188 800 c 0
+255.571289062 252.395507812 m 1
+ 250.193359375 252.397460938 244.91015625 250.983398438 240.251953125 248.293945312 c 2
+ 15.3330078125 118.448242188 l 2
+ 0.677734375 109.987304688 -4.3505859375 91.2373046875 4.1025390625 76.568359375 c 0
+ 12.5556640625 61.900390625 31.2890625 56.8681640625 45.9443359375 65.328125 c 2
+ 270.864257812 195.171875 l 2
+ 285.51953125 203.6328125 290.546875 222.3828125 282.09375 237.051757812 c 0
+ 276.625976562 246.541015625 266.515625 252.389648438 255.571289062 252.395507812 c 1
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+Ligature2: "Ligatures subtable" d Z
+EndChar
+
+StartChar: t_esh
+Encoding: 272 -1 30
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.135 61.3232<1.37738 30.6357 480.478 509.734>
+VStem: 224.92 61.2695<-67.2504 -37.9678 221.723 251.007>
+LayerCount: 2
+Fore
+SplineSet
+28.513671875 670.073242188 m 2
+ 18.7041015625 669.381835938 9.4052734375 663.98046875 4.123046875 654.8125 c 0
+ -4.326171875 640.147460938 0.701171875 621.391601562 15.3515625 612.919921875 c 2
+ 145.950195312 537.389648438 l 1
+ 194.211914062 509.478515625 l 1
+ 224.845703125 491.76171875 l 1
+ 224.859375 456.349609375 l 1
+ 224.874023438 410.458007812 l 1
+ 30.6357421875 410.458007812 l 2
+ 13.7158203125 410.458984375 -0.0009765625 396.73046875 0 379.794921875 c 0
+ 0 362.861328125 13.716796875 349.133789062 30.6357421875 349.134765625 c 2
+ 224.895507812 349.134765625 l 1
+ 286.15625 349.134765625 l 1
+ 480.477539062 349.134765625 l 2
+ 497.395507812 349.134765625 511.110351562 362.862304688 511.111328125 379.794921875 c 0
+ 511.111328125 396.729492188 497.396484375 410.458007812 480.477539062 410.458007812 c 2
+ 286.1328125 410.458007812 l 1
+ 286.100585938 509.455078125 l 2
+ 286.098632812 514.8359375 284.682617188 520.124023438 281.994140625 524.78515625 c 2
+ 281.994140625 524.7890625 l 2
+ 280.100585938 528.072265625 277.595703125 530.934570312 274.669921875 533.297851562 c 0
+ 273.4375 534.291992188 272.153320312 535.223632812 270.779296875 536.016601562 c 1
+ 270.779296875 536.014648438 l 1
+ 45.9697265625 666.029296875 l 2
+ 40.474609375 669.20703125 34.4033203125 670.48828125 28.517578125 670.073242188 c 2
+ 28.513671875 670.073242188 l 2
+255.555664062 252.385742188 m 2
+ 238.637695312 252.385742188 224.921875 238.658203125 224.921875 221.724609375 c 2
+ 224.919921875 -37.9677734375 l 2
+ 224.919921875 -54.90234375 238.63671875 -68.6298828125 255.555664062 -68.62890625 c 0
+ 272.473632812 -68.62890625 286.188476562 -54.9013671875 286.189453125 -37.9677734375 c 2
+ 286.189453125 221.72265625 l 2
+ 286.190429688 238.657226562 272.474609375 252.385742188 255.555664062 252.385742188 c 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+Ligature2: "Ligatures subtable" t S
+EndChar
+
+StartChar: f
+Encoding: 102 102 31
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.135 61.3242<1.37765 30.6338 480.476 509.734>
+VStem: 224.904 61.2852<-67.2492 -37.9756>
+LayerCount: 2
+Fore
+SplineSet
+482.592773438 670.073242188 m 2
+ 476.708007812 670.48828125 470.63671875 669.20703125 465.140625 666.029296875 c 2
+ 240.33203125 536.015625 l 1
+ 240.33203125 536.017578125 l 1
+ 238.958007812 535.223632812 237.673828125 534.291992188 236.44140625 533.297851562 c 0
+ 233.514648438 530.934570312 231.010742188 528.072265625 229.1171875 524.790039062 c 2
+ 229.1171875 524.786132812 l 2
+ 226.428710938 520.124023438 225.012695312 514.836914062 225.010742188 509.455078125 c 2
+ 224.978515625 410.458984375 l 1
+ 30.6337890625 410.458984375 l 2
+ 13.71484375 410.458984375 -0.0009765625 396.729492188 0 379.795898438 c 0
+ 0.0009765625 362.862304688 13.7158203125 349.135742188 30.6337890625 349.134765625 c 2
+ 224.954101562 349.134765625 l 1
+ 286.21484375 349.134765625 l 1
+ 480.475585938 349.134765625 l 2
+ 497.39453125 349.133789062 511.110351562 362.862304688 511.111328125 379.795898438 c 0
+ 511.111328125 396.73046875 497.39453125 410.459960938 480.475585938 410.458984375 c 2
+ 286.237304688 410.458984375 l 1
+ 286.251953125 456.350585938 l 1
+ 286.265625 491.76171875 l 1
+ 316.8984375 509.479492188 l 1
+ 365.16015625 537.390625 l 1
+ 495.759765625 612.919921875 l 2
+ 510.41015625 621.392578125 515.4375 640.147460938 506.987304688 654.8125 c 0
+ 501.706054688 663.981445312 492.40625 669.381835938 482.59765625 670.073242188 c 2
+ 482.592773438 670.073242188 l 2
+257.57421875 252.310546875 m 1
+ 251.685546875 252.7265625 245.616210938 251.448242188 240.119140625 248.274414062 c 2
+ 224.78515625 239.423828125 l 1
+ 194.172851562 221.751953125 l 1
+ 15.330078125 118.506835938 l 2
+ 0.671875 110.044921875 -4.3525390625 91.3037109375 4.1103515625 76.646484375 c 0
+ 12.5732421875 61.9892578125 31.318359375 56.966796875 45.9765625 65.4296875 c 2
+ 224.815429688 168.672851562 l 1
+ 224.850585938 86.375 l 1
+ 224.865234375 51.7998046875 l 1
+ 224.904296875 -38 l 2
+ 224.916015625 -54.9208984375 238.637695312 -68.6328125 255.559570312 -68.6279296875 c 0
+ 272.482421875 -68.6279296875 286.194335938 -54.896484375 286.189453125 -37.9755859375 c 2
+ 286.15234375 51.826171875 l 1
+ 286.134765625 86.375 l 1
+ 286.102539062 168.620117188 l 1
+ 286.081054688 221.67578125 l 1
+ 286.081054688 221.801757812 l 2
+ 286.069335938 227.159179688 284.655273438 232.421875 281.977539062 237.0625 c 1
+ 281.984375 237.060546875 l 1
+ 276.694335938 246.220703125 267.387695312 251.6171875 257.57421875 252.310546875 c 1
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: v
+Encoding: 118 118 32
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.144 61.3232<1.37738 30.6357 480.471 509.729>
+VStem: 224.917 61.2695<769.346 798.617>
+LayerCount: 2
+Fore
+SplineSet
+255.557617188 800 m 1
+ 238.634765625 800 224.911132812 786.291992188 224.90234375 769.372070312 c 2
+ 224.86328125 679.572265625 l 1
+ 224.84765625 644.997070312 l 1
+ 224.813476562 562.700195312 l 1
+ 45.9765625 665.942382812 l 2
+ 31.3173828125 674.40625 12.5732421875 669.3828125 4.1103515625 654.7265625 c 0
+ -4.3515625 640.069335938 0.671875 621.329101562 15.330078125 612.868164062 c 2
+ 194.170898438 509.625976562 l 1
+ 224.783203125 491.952148438 l 1
+ 224.916992188 491.872070312 l 1
+ 224.916992188 410.466796875 l 1
+ 30.6357421875 410.466796875 l 2
+ 13.7158203125 410.467773438 -0.0009765625 396.739257812 0 379.8046875 c 0
+ 0 362.870117188 13.716796875 349.143554688 30.6357421875 349.143554688 c 2
+ 480.470703125 349.143554688 l 2
+ 497.389648438 349.143554688 511.10546875 362.870117188 511.106445312 379.8046875 c 0
+ 511.107421875 396.739257812 497.390625 410.467773438 480.470703125 410.466796875 c 2
+ 286.186523438 410.466796875 l 1
+ 286.186523438 509.650390625 l 1
+ 286.078125 509.650390625 l 1
+ 286.078125 509.6953125 l 1
+ 286.09765625 562.75 l 1
+ 286.131835938 644.995117188 l 1
+ 286.147460938 679.543945312 l 1
+ 286.186523438 769.345703125 l 2
+ 286.186523438 786.266601562 272.479492188 799.995117188 255.556640625 799.995117188 c 1
+ 255.557617188 800 l 1
+255.540039062 252.395507812 m 2
+ 244.595703125 252.389648438 234.484375 246.541992188 229.016601562 237.052734375 c 0
+ 220.563476562 222.383789062 225.591796875 203.633789062 240.247070312 195.172851562 c 2
+ 465.165039062 65.3291015625 l 2
+ 479.8203125 56.8671875 498.555664062 61.900390625 507.008789062 76.5693359375 c 0
+ 515.4609375 91.2392578125 510.432617188 109.989257812 495.776367188 118.44921875 c 2
+ 270.858398438 248.294921875 l 2
+ 266.201171875 250.983398438 260.916992188 252.3984375 255.540039062 252.395507812 c 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: theta
+Encoding: 273 952 33
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.138 61.3252<1.37765 30.6338 480.476 509.734>
+VStem: 224.92 61.2695<-67.2495 -37.9668 221.726 251.01 769.337 798.621>
+LayerCount: 2
+Fore
+SplineSet
+255.555664062 800 m 0
+ 238.635742188 800.000976562 224.920898438 786.271484375 224.921875 769.336914062 c 2
+ 224.921875 562.584960938 l 1
+ 224.700195312 562.71484375 l 1
+ 176.46484375 590.588867188 l 1
+ 45.935546875 666.014648438 l 2
+ 31.29296875 674.4765625 12.568359375 669.45703125 4.1123046875 654.802734375 c 0
+ -4.3466796875 640.14453125 0.669921875 621.396484375 15.31640625 612.93359375 c 2
+ 145.846679688 537.505859375 l 1
+ 224.92578125 491.806640625 l 1
+ 224.92578125 410.462890625 l 1
+ 30.6337890625 410.462890625 l 2
+ 13.71484375 410.461914062 -0.0009765625 396.733398438 0 379.798828125 c 0
+ 0.0009765625 362.865234375 13.7158203125 349.138671875 30.6337890625 349.137695312 c 2
+ 480.475585938 349.137695312 l 2
+ 497.39453125 349.137695312 511.110351562 362.864257812 511.111328125 379.798828125 c 0
+ 511.111328125 396.734375 497.395507812 410.462890625 480.475585938 410.462890625 c 2
+ 286.193359375 410.462890625 l 1
+ 286.193359375 492.084960938 l 1
+ 495.319335938 612.931640625 l 2
+ 509.965820312 621.39453125 514.982421875 640.142578125 506.5234375 654.80078125 c 0
+ 498.067382812 669.455078125 479.342773438 674.474609375 464.700195312 666.012695312 c 2
+ 334.170898438 590.586914062 l 1
+ 286.189453125 562.860351562 l 1
+ 286.189453125 769.336914062 l 2
+ 286.189453125 786.270507812 272.473632812 800 255.555664062 800 c 0
+255.555664062 252.388671875 m 2
+ 238.637695312 252.388671875 224.921875 238.661132812 224.921875 221.727539062 c 2
+ 224.919921875 -37.966796875 l 2
+ 224.919921875 -54.9013671875 238.63671875 -68.62890625 255.555664062 -68.6279296875 c 0
+ 272.473632812 -68.6279296875 286.188476562 -54.900390625 286.189453125 -37.966796875 c 2
+ 286.189453125 221.725585938 l 2
+ 286.190429688 238.66015625 272.474609375 252.388671875 255.555664062 252.388671875 c 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+Ligature2: "Ligatures subtable" T H
+EndChar
+
+StartChar: eth
+Encoding: 240 240 34
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.138 61.3252<1.3772 30.6338 480.476 509.734>
+VStem: 224.922 61.2676<-67.2493 -37.9648 769.339 798.622>
+LayerCount: 2
+Fore
+SplineSet
+255.555664062 800 m 0
+ 238.63671875 800.000976562 224.919921875 786.2734375 224.919921875 769.338867188 c 2
+ 224.921875 509.646484375 l 1
+ 224.919921875 410.462890625 l 1
+ 30.6337890625 410.462890625 l 2
+ 13.71484375 410.461914062 -0.0009765625 396.733398438 0 379.798828125 c 0
+ 0 362.866210938 13.71484375 349.138671875 30.6337890625 349.137695312 c 2
+ 480.475585938 349.137695312 l 2
+ 497.39453125 349.137695312 511.110351562 362.865234375 511.111328125 379.798828125 c 0
+ 511.112304688 396.734375 497.395507812 410.462890625 480.475585938 410.462890625 c 2
+ 286.189453125 410.462890625 l 1
+ 286.189453125 509.646484375 l 1
+ 286.189453125 769.338867188 l 2
+ 286.188476562 786.272460938 272.473632812 800 255.555664062 800 c 0
+255.557617188 252.388671875 m 2
+ 255.555664062 252.38671875 l 2
+ 250.177734375 252.385742188 244.893554688 250.969726562 240.236328125 248.28125 c 2
+ 145.98046875 193.864257812 l 1
+ 15.330078125 118.438476562 l 2
+ 0.6689453125 109.975585938 -4.3525390625 91.2275390625 4.1142578125 76.5693359375 c 0
+ 12.5791015625 61.9150390625 31.3203125 56.8955078125 45.9765625 65.357421875 c 2
+ 176.627929688 140.783203125 l 1
+ 224.909179688 168.657226562 l 1
+ 225.1328125 168.787109375 l 1
+ 225.1328125 -37.96484375 l 2
+ 225.131835938 -54.8994140625 238.858398438 -68.62890625 255.793945312 -68.6279296875 c 0
+ 272.728515625 -68.6279296875 286.45703125 -54.8984375 286.456054688 -37.96484375 c 2
+ 286.456054688 168.51171875 l 1
+ 334.483398438 140.78515625 l 1
+ 465.134765625 65.359375 l 2
+ 479.790039062 56.8974609375 498.532226562 61.9169921875 506.99609375 76.5712890625 c 0
+ 515.463867188 91.2294921875 510.44140625 109.977539062 495.78125 118.440429688 c 2
+ 270.880859375 248.279296875 l 1
+ 270.876953125 248.28125 l 2
+ 269.502929688 249.075195312 268.056640625 249.723632812 266.580078125 250.294921875 c 0
+ 263.072265625 251.649414062 259.344726562 252.388671875 255.557617188 252.388671875 c 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+Ligature2: "Ligatures subtable" t h
+EndChar
+
+StartChar: s
+Encoding: 115 115 35
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.138 61.3252<1.37729 30.6338 480.478 509.734>
+VStem: 224.922 61.2695<-67.2492 -37.9756 769.337 798.621>
+LayerCount: 2
+Fore
+SplineSet
+255.555664062 800 m 0
+ 238.63671875 800 224.920898438 786.270507812 224.921875 769.336914062 c 2
+ 224.921875 562.725585938 l 1
+ 224.921875 527.359375 l 1
+ 224.921875 509.646484375 l 1
+ 224.921875 410.462890625 l 1
+ 30.6337890625 410.462890625 l 2
+ 13.71484375 410.461914062 -0.0009765625 396.733398438 0 379.798828125 c 0
+ 0 362.865234375 13.7158203125 349.138671875 30.6337890625 349.137695312 c 2
+ 480.477539062 349.137695312 l 2
+ 497.395507812 349.138671875 511.110351562 362.865234375 511.111328125 379.798828125 c 0
+ 511.112304688 396.733398438 497.396484375 410.461914062 480.477539062 410.462890625 c 2
+ 286.189453125 410.462890625 l 1
+ 286.189453125 491.9375 l 1
+ 316.87109375 509.650390625 l 1
+ 388.092773438 550.766601562 l 1
+ 418.014648438 568.0390625 l 1
+ 495.78125 612.935546875 l 2
+ 510.432617188 621.396484375 515.459960938 640.142578125 507.009765625 654.80859375 c 0
+ 498.555664062 669.473632812 479.825195312 674.504882812 465.170898438 666.047851562 c 2
+ 387.40234375 621.155273438 l 1
+ 357.4609375 603.87109375 l 1
+ 286.19140625 562.727539062 l 1
+ 286.19140625 769.336914062 l 2
+ 286.192382812 786.271484375 272.475585938 800 255.555664062 800 c 0
+257.57421875 252.3125 m 2
+ 251.685546875 252.728515625 245.616210938 251.451171875 240.119140625 248.27734375 c 2
+ 224.78515625 239.42578125 l 1
+ 194.172851562 221.75390625 l 1
+ 15.330078125 118.5078125 l 2
+ 0.671875 110.046875 -4.3525390625 91.3046875 4.1103515625 76.6474609375 c 0
+ 12.5732421875 61.990234375 31.318359375 56.9677734375 45.9765625 65.4306640625 c 2
+ 224.815429688 168.674804688 l 1
+ 224.850585938 86.3759765625 l 1
+ 224.865234375 51.80078125 l 1
+ 224.904296875 -37.9990234375 l 2
+ 224.916015625 -54.919921875 238.637695312 -68.6328125 255.559570312 -68.6279296875 c 0
+ 272.482421875 -68.6279296875 286.194335938 -54.896484375 286.189453125 -37.9755859375 c 2
+ 286.15234375 51.8271484375 l 1
+ 286.134765625 86.3759765625 l 1
+ 286.102539062 168.622070312 l 1
+ 286.081054688 221.677734375 l 1
+ 286.081054688 221.803710938 l 2
+ 286.069335938 227.161132812 284.655273438 232.424804688 281.977539062 237.064453125 c 1
+ 281.984375 237.0625 l 1
+ 276.694335938 246.22265625 267.387695312 251.620117188 257.57421875 252.313476562 c 1
+ 257.57421875 252.3125 l 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: z
+Encoding: 122 122 36
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.138 61.3242<1.37738 30.6357 480.476 509.734>
+VStem: 224.919 61.2695<-67.2493 -37.9648 769.346 798.617>
+LayerCount: 2
+Fore
+SplineSet
+255.559570312 800 m 1
+ 238.637695312 800 224.913085938 786.291992188 224.904296875 769.37109375 c 2
+ 224.865234375 679.571289062 l 1
+ 224.850585938 644.995117188 l 1
+ 224.815429688 562.697265625 l 1
+ 45.9765625 665.94140625 l 2
+ 31.318359375 674.404296875 12.5732421875 669.381835938 4.1103515625 654.724609375 c 0
+ -4.3525390625 640.067382812 0.671875 621.327148438 15.330078125 612.866210938 c 2
+ 194.172851562 509.622070312 l 1
+ 224.78515625 491.948242188 l 1
+ 224.919921875 491.868164062 l 1
+ 224.919921875 410.461914062 l 1
+ 30.6357421875 410.461914062 l 2
+ 13.7158203125 410.462890625 -0.0009765625 396.734375 0 379.798828125 c 0
+ 0 362.864257812 13.716796875 349.137695312 30.6357421875 349.137695312 c 2
+ 480.475585938 349.137695312 l 2
+ 497.39453125 349.137695312 511.111328125 362.864257812 511.111328125 379.798828125 c 0
+ 511.112304688 396.734375 497.395507812 410.462890625 480.475585938 410.461914062 c 2
+ 286.189453125 410.461914062 l 1
+ 286.189453125 509.646484375 l 1
+ 286.081054688 509.646484375 l 1
+ 286.081054688 509.692382812 l 1
+ 286.100585938 562.747070312 l 1
+ 286.134765625 644.993164062 l 1
+ 286.150390625 679.54296875 l 1
+ 286.188476562 769.345703125 l 2
+ 286.188476562 786.265625 272.481445312 799.995117188 255.559570312 799.995117188 c 1
+ 255.559570312 800 l 1
+255.552734375 252.388671875 m 2
+ 238.633789062 252.388671875 224.918945312 238.661132812 224.918945312 221.727539062 c 2
+ 224.918945312 204.012695312 l 1
+ 224.918945312 168.646484375 l 1
+ 224.918945312 -37.96484375 l 2
+ 224.918945312 -54.8984375 238.633789062 -68.6279296875 255.552734375 -68.6279296875 c 0
+ 272.47265625 -68.62890625 286.189453125 -54.8994140625 286.188476562 -37.96484375 c 2
+ 286.188476562 168.64453125 l 1
+ 357.459960938 127.5 l 1
+ 387.401367188 110.216796875 l 1
+ 465.168945312 65.32421875 l 2
+ 479.822265625 56.8671875 498.5546875 61.8984375 507.008789062 76.5625 c 0
+ 515.458984375 91.2294921875 510.430664062 109.975585938 495.778320312 118.436523438 c 2
+ 418.01171875 163.333007812 l 1
+ 388.091796875 180.60546875 l 1
+ 316.870117188 221.721679688 l 1
+ 270.923828125 248.247070312 l 1
+ 270.817382812 248.309570312 l 2
+ 266.173828125 250.981445312 260.912109375 252.387695312 255.555664062 252.388671875 c 2
+ 255.552734375 252.388671875 l 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: esh
+Encoding: 274 643 37
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.136 61.3242<1.37729 30.6338 480.478 509.734>
+VStem: 225.132 61.3242<-67.2493 -37.9648>
+LayerCount: 2
+Fore
+SplineSet
+479.6328125 670.137695312 m 0
+ 474.693359375 670.008789062 469.71484375 668.681640625 465.134765625 666.037109375 c 2
+ 334.483398438 590.600585938 l 1
+ 286.202148438 562.72265625 l 1
+ 255.555664062 545.028320312 l 1
+ 224.909179688 562.72265625 l 1
+ 176.627929688 590.600585938 l 1
+ 45.9765625 666.037109375 l 2
+ 40.48046875 669.2109375 34.41015625 670.48828125 28.5224609375 670.073242188 c 0
+ 18.7099609375 669.379882812 9.4052734375 663.985351562 4.1142578125 654.825195312 c 0
+ -4.3525390625 640.165039062 0.6689453125 621.413085938 15.330078125 612.94921875 c 2
+ 145.98046875 537.510742188 l 1
+ 224.921875 491.927734375 l 1
+ 224.921875 410.459960938 l 1
+ 30.6337890625 410.459960938 l 2
+ 13.71484375 410.459960938 -0.0009765625 396.73046875 0 379.796875 c 0
+ 0 362.86328125 13.7158203125 349.135742188 30.6337890625 349.135742188 c 2
+ 480.477539062 349.135742188 l 2
+ 497.395507812 349.135742188 511.110351562 362.86328125 511.111328125 379.796875 c 0
+ 511.112304688 396.73046875 497.396484375 410.459960938 480.477539062 410.459960938 c 2
+ 286.19140625 410.459960938 l 1
+ 286.19140625 491.927734375 l 1
+ 495.78125 612.94921875 l 2
+ 510.442382812 621.413085938 515.463867188 640.165039062 506.99609375 654.825195312 c 0
+ 501.177734375 664.901367188 490.5 670.421875 479.6328125 670.137695312 c 0
+255.557617188 252.387695312 m 1
+ 255.555664062 252.385742188 l 2
+ 250.177734375 252.384765625 244.893554688 250.96875 240.236328125 248.280273438 c 2
+ 145.981445312 193.86328125 l 1
+ 15.330078125 118.4375 l 2
+ 0.6689453125 109.974609375 -4.3525390625 91.2265625 4.1142578125 76.568359375 c 0
+ 12.5791015625 61.9140625 31.3203125 56.89453125 45.9765625 65.3564453125 c 2
+ 176.627929688 140.78125 l 1
+ 224.909179688 168.65625 l 1
+ 225.131835938 168.786132812 l 1
+ 225.131835938 -37.96484375 l 2
+ 225.131835938 -54.8994140625 238.858398438 -68.62890625 255.793945312 -68.6279296875 c 0
+ 272.728515625 -68.6279296875 286.45703125 -54.8984375 286.456054688 -37.96484375 c 2
+ 286.456054688 168.510742188 l 1
+ 334.483398438 140.784179688 l 1
+ 465.134765625 65.3583984375 l 2
+ 479.790039062 56.8974609375 498.532226562 61.916015625 506.99609375 76.5712890625 c 0
+ 515.463867188 91.228515625 510.44140625 109.9765625 495.78125 118.439453125 c 2
+ 270.880859375 248.27734375 l 1
+ 270.876953125 248.279296875 l 2
+ 269.502929688 249.073242188 268.056640625 249.721679688 266.580078125 250.29296875 c 0
+ 263.072265625 251.647460938 259.344726562 252.38671875 255.557617188 252.38671875 c 2
+ 255.557617188 252.387695312 l 1
+EndSplineSet
+Validated: 37
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: ezh
+Encoding: 275 658 38
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.14 61.3242<1.37765 30.6338 480.476 509.734>
+VStem: 224.922 61.2676<769.337 798.621>
+LayerCount: 2
+Fore
+SplineSet
+255.555664062 800 m 0
+ 238.635742188 800.000976562 224.920898438 786.271484375 224.921875 769.336914062 c 2
+ 224.921875 562.5859375 l 1
+ 224.700195312 562.715820312 l 1
+ 176.46484375 590.58984375 l 1
+ 45.935546875 666.015625 l 2
+ 31.29296875 674.4765625 12.568359375 669.458007812 4.1123046875 654.802734375 c 0
+ -4.3466796875 640.145507812 0.669921875 621.397460938 15.31640625 612.934570312 c 2
+ 145.846679688 537.506835938 l 1
+ 224.92578125 491.80859375 l 1
+ 224.92578125 410.463867188 l 1
+ 30.6337890625 410.463867188 l 2
+ 13.71484375 410.463867188 -0.0009765625 396.734375 0 379.80078125 c 0
+ 0.0009765625 362.8671875 13.7158203125 349.140625 30.6337890625 349.139648438 c 2
+ 480.475585938 349.139648438 l 2
+ 497.39453125 349.139648438 511.110351562 362.866210938 511.111328125 379.80078125 c 0
+ 511.111328125 396.735351562 497.395507812 410.46484375 480.475585938 410.463867188 c 2
+ 286.193359375 410.463867188 l 1
+ 286.193359375 492.0859375 l 1
+ 495.319335938 612.931640625 l 2
+ 509.965820312 621.395507812 514.982421875 640.143554688 506.5234375 654.80078125 c 0
+ 498.067382812 669.455078125 479.342773438 674.474609375 464.700195312 666.013671875 c 2
+ 334.170898438 590.587890625 l 1
+ 286.189453125 562.861328125 l 1
+ 286.189453125 769.336914062 l 2
+ 286.189453125 786.270507812 272.473632812 800 255.555664062 800 c 0
+255.555664062 252.390625 m 2
+ 250.177734375 252.390625 244.893554688 250.974609375 240.236328125 248.286132812 c 2
+ 145.98046875 193.860351562 l 1
+ 15.330078125 118.423828125 l 2
+ 0.6689453125 109.958984375 -4.3525390625 91.20703125 4.1142578125 76.5458984375 c 0
+ 12.5791015625 61.8896484375 31.3203125 56.87109375 45.9765625 65.333984375 c 2
+ 176.627929688 140.770507812 l 1
+ 224.909179688 168.6484375 l 1
+ 255.555664062 186.342773438 l 1
+ 286.202148438 168.6484375 l 1
+ 334.483398438 140.770507812 l 1
+ 465.134765625 65.333984375 l 2
+ 479.791015625 56.87109375 498.532226562 61.8896484375 506.99609375 76.5458984375 c 0
+ 515.463867188 91.20703125 510.442382812 109.958984375 495.78125 118.423828125 c 2
+ 270.8828125 248.28125 l 1
+ 270.8828125 248.283203125 l 2
+ 269.509765625 249.077148438 268.060546875 249.725585938 266.583984375 250.296875 c 0
+ 263.076171875 251.651367188 259.348632812 252.390625 255.561523438 252.390625 c 2
+ 255.555664062 252.390625 l 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: h
+Encoding: 104 104 39
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.138 61.3252<1.37729 30.6338 480.476 509.734>
+VStem: 224.922 61.2676<-67.2493 -37.9648 769.339 798.622>
+LayerCount: 2
+Fore
+SplineSet
+255.555664062 800 m 0
+ 238.63671875 800.000976562 224.919921875 786.2734375 224.919921875 769.338867188 c 2
+ 224.921875 509.646484375 l 1
+ 224.919921875 410.462890625 l 1
+ 30.6337890625 410.462890625 l 2
+ 13.71484375 410.461914062 -0.0009765625 396.733398438 0 379.798828125 c 0
+ 0 362.865234375 13.7158203125 349.138671875 30.6337890625 349.137695312 c 2
+ 480.475585938 349.137695312 l 2
+ 497.39453125 349.137695312 511.110351562 362.865234375 511.111328125 379.798828125 c 0
+ 511.111328125 396.734375 497.395507812 410.462890625 480.475585938 410.462890625 c 2
+ 286.189453125 410.462890625 l 1
+ 286.189453125 509.646484375 l 1
+ 286.189453125 769.338867188 l 2
+ 286.188476562 786.272460938 272.473632812 800 255.555664062 800 c 0
+255.553710938 252.388671875 m 2
+ 238.634765625 252.388671875 224.918945312 238.661132812 224.919921875 221.727539062 c 2
+ 224.919921875 204.012695312 l 1
+ 224.919921875 168.646484375 l 1
+ 224.919921875 -37.96484375 l 2
+ 224.918945312 -54.8984375 238.634765625 -68.6279296875 255.553710938 -68.6279296875 c 0
+ 272.473632812 -68.62890625 286.190429688 -54.8994140625 286.189453125 -37.96484375 c 2
+ 286.189453125 168.64453125 l 1
+ 357.4609375 127.5 l 1
+ 387.40234375 110.216796875 l 1
+ 465.168945312 65.32421875 l 2
+ 479.823242188 56.8671875 498.555664062 61.8984375 507.009765625 76.5625 c 0
+ 515.459960938 91.2294921875 510.430664062 109.975585938 495.779296875 118.436523438 c 2
+ 418.012695312 163.333007812 l 1
+ 388.092773438 180.60546875 l 1
+ 316.87109375 221.721679688 l 1
+ 270.924804688 248.247070312 l 1
+ 270.818359375 248.309570312 l 2
+ 266.174804688 250.981445312 260.912109375 252.387695312 255.555664062 252.388671875 c 2
+ 255.553710938 252.388671875 l 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: turnedr
+Encoding: 276 633 40
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.138 61.3252<1.3772 30.6338 480.478 509.734>
+VStem: 224.92 61.2695<-67.2495 -37.9668 221.728 251.01 769.337 798.621>
+LayerCount: 2
+Fore
+SplineSet
+255.555664062 800 m 0
+ 238.63671875 800 224.920898438 786.270507812 224.921875 769.336914062 c 2
+ 224.921875 562.725585938 l 1
+ 224.921875 527.359375 l 1
+ 224.921875 509.646484375 l 1
+ 224.921875 410.462890625 l 1
+ 30.6337890625 410.462890625 l 2
+ 13.71484375 410.461914062 -0.0009765625 396.733398438 0 379.798828125 c 0
+ 0 362.865234375 13.71484375 349.138671875 30.6337890625 349.137695312 c 2
+ 480.477539062 349.137695312 l 2
+ 497.395507812 349.138671875 511.110351562 362.865234375 511.111328125 379.798828125 c 0
+ 511.112304688 396.733398438 497.396484375 410.461914062 480.477539062 410.462890625 c 2
+ 286.189453125 410.462890625 l 1
+ 286.189453125 491.9375 l 1
+ 316.870117188 509.650390625 l 1
+ 388.092773438 550.766601562 l 1
+ 418.014648438 568.0390625 l 1
+ 495.78125 612.935546875 l 2
+ 510.432617188 621.396484375 515.459960938 640.142578125 507.009765625 654.80859375 c 0
+ 498.555664062 669.473632812 479.825195312 674.504882812 465.170898438 666.047851562 c 2
+ 387.40234375 621.155273438 l 1
+ 357.4609375 603.87109375 l 1
+ 286.19140625 562.727539062 l 1
+ 286.19140625 769.336914062 l 2
+ 286.192382812 786.271484375 272.475585938 800 255.555664062 800 c 0
+255.555664062 252.388671875 m 2
+ 238.63671875 252.388671875 224.921875 238.661132812 224.921875 221.727539062 c 2
+ 224.919921875 -37.966796875 l 2
+ 224.919921875 -54.9013671875 238.63671875 -68.62890625 255.555664062 -68.6279296875 c 0
+ 272.473632812 -68.6279296875 286.189453125 -54.900390625 286.189453125 -37.966796875 c 2
+ 286.189453125 221.727539062 l 2
+ 286.189453125 238.661132812 272.473632812 252.388671875 255.555664062 252.388671875 c 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: y
+Encoding: -1 121 41
+Width: 449
+VWidth: 824
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+EndChar
+
+StartChar: w
+Encoding: 119 119 42
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.152 61.3203<1.37738 30.6357 480.478 509.734>
+LayerCount: 2
+Fore
+SplineSet
+479.6328125 670.138671875 m 1
+ 474.693359375 670.009765625 469.71484375 668.680664062 465.134765625 666.036132812 c 2
+ 334.483398438 590.603515625 l 1
+ 286.202148438 562.7265625 l 1
+ 255.555664062 545.034179688 l 1
+ 224.909179688 562.7265625 l 1
+ 176.627929688 590.603515625 l 1
+ 45.9765625 666.036132812 l 2
+ 40.48046875 669.208984375 34.41015625 670.486328125 28.5224609375 670.071289062 c 0
+ 18.708984375 669.37890625 9.404296875 663.984375 4.1142578125 654.82421875 c 0
+ -4.3525390625 640.165039062 0.6689453125 621.415039062 15.330078125 612.951171875 c 2
+ 145.98046875 537.516601562 l 1
+ 240.236328125 483.09375 l 2
+ 244.893554688 480.40625 250.177734375 478.990234375 255.555664062 478.989257812 c 1
+ 259.342773438 478.990234375 263.0703125 479.728515625 266.577148438 481.083007812 c 0
+ 268.053710938 481.654296875 269.502929688 482.302734375 270.876953125 483.096679688 c 2
+ 270.876953125 483.098632812 l 1
+ 495.776367188 612.951171875 l 2
+ 510.4375 621.415039062 515.459960938 640.165039062 506.9921875 654.82421875 c 0
+ 501.172851562 664.900390625 490.49609375 670.421875 479.62890625 670.138671875 c 1
+ 479.6328125 670.138671875 l 1
+30.6357421875 410.47265625 m 2
+ 13.7158203125 410.473632812 -0.0009765625 396.745117188 0 379.811523438 c 0
+ 0 362.87890625 13.716796875 349.151367188 30.6357421875 349.15234375 c 2
+ 480.477539062 349.15234375 l 2
+ 497.395507812 349.15234375 511.110351562 362.87890625 511.111328125 379.811523438 c 0
+ 511.111328125 396.744140625 497.396484375 410.47265625 480.477539062 410.47265625 c 2
+ 30.6357421875 410.47265625 l 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: l
+Encoding: 108 108 43
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.138 61.3252<1.3772 30.6338 480.476 509.734>
+VStem: 224.92 61.2695<-67.2495 -37.9668 221.726 251.01 769.339 798.622>
+LayerCount: 2
+Fore
+SplineSet
+255.555664062 800 m 0
+ 238.63671875 800.000976562 224.919921875 786.2734375 224.919921875 769.338867188 c 2
+ 224.921875 509.646484375 l 1
+ 224.919921875 410.462890625 l 1
+ 30.6337890625 410.462890625 l 2
+ 13.71484375 410.461914062 -0.0009765625 396.733398438 0 379.798828125 c 0
+ 0 362.866210938 13.71484375 349.138671875 30.6337890625 349.137695312 c 2
+ 480.475585938 349.137695312 l 2
+ 497.39453125 349.137695312 511.110351562 362.865234375 511.111328125 379.798828125 c 0
+ 511.112304688 396.734375 497.395507812 410.462890625 480.475585938 410.462890625 c 2
+ 286.189453125 410.462890625 l 1
+ 286.189453125 509.646484375 l 1
+ 286.189453125 769.338867188 l 2
+ 286.188476562 786.272460938 272.473632812 800 255.555664062 800 c 0
+255.555664062 252.388671875 m 2
+ 238.637695312 252.388671875 224.921875 238.661132812 224.921875 221.727539062 c 2
+ 224.919921875 -37.966796875 l 2
+ 224.919921875 -54.9013671875 238.63671875 -68.62890625 255.555664062 -68.6279296875 c 0
+ 272.473632812 -68.6279296875 286.188476562 -54.900390625 286.189453125 -37.966796875 c 2
+ 286.189453125 221.725585938 l 2
+ 286.190429688 238.66015625 272.474609375 252.388671875 255.555664062 252.388671875 c 2
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: space
+Encoding: 32 32 44
+Width: 311
+VWidth: 824
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+Kerns2: 44 250 "punctuation per glyph data 0"
+EndChar
+
+StartChar: E
+Encoding: 69 69 45
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+Substitution2: "LetterToGlyph1 subtable" epsilon
+EndChar
+
+StartChar: T
+Encoding: 84 84 46
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+EndChar
+
+StartChar: H
+Encoding: 72 72 47
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+EndChar
+
+StartChar: c
+Encoding: 99 99 48
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+EndChar
+
+StartChar: o
+Encoding: 111 111 49
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+EndChar
+
+StartChar: a
+Encoding: 97 97 50
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+EndChar
+
+StartChar: e
+Encoding: 101 101 51
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+EndChar
+
+StartChar: slash
+Encoding: 47 47 52
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+EndChar
+
+StartChar: r
+Encoding: 114 114 53
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+Substitution2: "LetterToGlyph2 subtable" turnedr
+EndChar
+
+StartChar: I
+Encoding: 73 73 54
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+Substitution2: "LetterToGlyph1 subtable" smallI
+EndChar
+
+StartChar: U
+Encoding: 85 85 55
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+Substitution2: "LetterToGlyph1 subtable" upsilon
+EndChar
+
+StartChar: at
+Encoding: 64 64 56
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+Substitution2: "LetterToGlyph2 subtable" schwa
+EndChar
+
+StartChar: O
+Encoding: 79 79 57
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+Substitution2: "LetterToGlyph1 subtable" openo
+EndChar
+
+StartChar: A
+Encoding: 65 65 58
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+Substitution2: "LetterToGlyph1 subtable" scripta
+EndChar
+
+StartChar: j
+Encoding: 106 106 59
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.138 61.3242<1.37738 30.6357 480.476 509.734>
+VStem: 224.92 61.2695<-67.2495 -37.9668 221.728 251.01 769.346 798.617>
+LayerCount: 2
+Fore
+SplineSet
+255.559570312 800 m 5
+ 238.637695312 800 224.913085938 786.291992188 224.904296875 769.37109375 c 6
+ 224.865234375 679.571289062 l 5
+ 224.850585938 644.995117188 l 5
+ 224.815429688 562.697265625 l 5
+ 45.9765625 665.94140625 l 6
+ 31.318359375 674.404296875 12.5732421875 669.381835938 4.1103515625 654.724609375 c 4
+ -4.3525390625 640.067382812 0.671875 621.327148438 15.330078125 612.866210938 c 6
+ 194.172851562 509.622070312 l 5
+ 224.78515625 491.948242188 l 5
+ 224.919921875 491.868164062 l 5
+ 224.919921875 410.461914062 l 5
+ 30.6357421875 410.461914062 l 6
+ 13.7158203125 410.462890625 -0.0009765625 396.734375 0 379.798828125 c 4
+ 0 362.864257812 13.716796875 349.137695312 30.6357421875 349.137695312 c 6
+ 480.475585938 349.137695312 l 6
+ 497.39453125 349.137695312 511.111328125 362.864257812 511.111328125 379.798828125 c 4
+ 511.112304688 396.734375 497.395507812 410.462890625 480.475585938 410.461914062 c 6
+ 286.189453125 410.461914062 l 5
+ 286.189453125 509.646484375 l 5
+ 286.081054688 509.646484375 l 5
+ 286.081054688 509.692382812 l 5
+ 286.100585938 562.747070312 l 5
+ 286.134765625 644.993164062 l 5
+ 286.150390625 679.54296875 l 5
+ 286.188476562 769.345703125 l 6
+ 286.188476562 786.265625 272.481445312 799.995117188 255.559570312 799.995117188 c 5
+ 255.559570312 800 l 5
+255.555664062 252.388671875 m 6
+ 238.637695312 252.388671875 224.922851562 238.661132812 224.921875 221.727539062 c 6
+ 224.919921875 -37.966796875 l 6
+ 224.920898438 -54.9013671875 238.63671875 -68.62890625 255.555664062 -68.6279296875 c 4
+ 272.474609375 -68.6279296875 286.189453125 -54.900390625 286.189453125 -37.966796875 c 6
+ 286.189453125 221.727539062 l 6
+ 286.189453125 238.661132812 272.474609375 252.388671875 255.555664062 252.388671875 c 6
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 4 subtable" dx=0 dy=0 dh=-449 dv=0
+Position2: "Single Positioning lookup 3 subtable" dx=0 dy=0 dh=0 dv=0
+EndChar
+
+StartChar: exclam
+Encoding: 33 33 60
+Width: 257
+Flags: W
+HStem: 107.194 122.592<149.806 242.487>
+VStem: 134.851 122.592<122.15 214.831> 164.731 62.8281<276.66 654.763>
+LayerCount: 2
+Fore
+SplineSet
+196.145507812 654.825195312 m 0xa0
+ 232.923828125 654.825195312 232.923828125 654.826171875 232.157226562 607.543945312 c 0
+ 226.793945312 276.56640625 232.923828125 654.825195312 227.559570312 323.848632812 c 0
+ 226.793945312 276.56640625 226.793945312 276.567382812 196.145507812 276.567382812 c 0
+ 165.498046875 276.567382812 165.498046875 276.56640625 164.731445312 323.848632812 c 0
+ 159.368164062 654.825195312 165.498046875 276.56640625 160.133789062 607.543945312 c 0
+ 159.368164062 654.826171875 159.368164062 654.825195312 196.145507812 654.825195312 c 0xa0
+196.145507812 229.786132812 m 0
+ 229.975585938 229.786132812 257.442382812 202.3203125 257.442382812 168.491210938 c 0
+ 257.442382812 134.661132812 229.9765625 107.194335938 196.145507812 107.194335938 c 0
+ 162.31640625 107.194335938 134.850585938 134.661132812 134.850585938 168.491210938 c 0xc0
+ 134.8515625 202.3203125 162.31640625 229.78515625 196.145507812 229.786132812 c 0
+EndSplineSet
+Validated: 37
+EndChar
+
+StartChar: period
+Encoding: 46 46 61
+Width: 257
+Flags: W
+HStem: 303.181 122.592<149.805 242.489>
+VStem: 134.851 122.593<318.135 410.818>
+LayerCount: 2
+Fore
+SplineSet
+257.443359375 364.4765625 m 4
+ 257.443359375 330.646484375 229.977539062 303.180664062 196.147460938 303.180664062 c 0
+ 162.31640625 303.180664062 134.850585938 330.646484375 134.850585938 364.4765625 c 0
+ 134.850585938 398.306640625 162.31640625 425.772460938 196.147460938 425.772460938 c 0
+ 229.977539062 425.772460938 257.443359375 398.306640625 257.443359375 364.4765625 c 4
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: comma
+Encoding: 44 44 62
+Width: 257
+Flags: W
+HStem: 241.886 57.418<134.885 152.914>
+VStem: 134.851 122.592<316.389 410.826>
+LayerCount: 2
+Fore
+SplineSet
+196.147460938 425.772460938 m 0
+ 230.000976562 425.772460938 257.442382812 398.330078125 257.442382812 364.477539062 c 0
+ 257.442382812 317.057617188 205.974609375 241.885742188 152.538085938 241.885742188 c 0
+ 134.850585938 241.884765625 134.850585938 241.883789062 134.850585938 269.272460938 c 4
+ 134.850585938 293.540039062 134.8515625 293.525390625 147.059570312 299.303710938 c 0
+ 180.799804688 315.272460938 134.850585938 316.91796875 134.850585938 364.477539062 c 0
+ 134.850585938 398.330078125 162.294921875 425.772460938 196.147460938 425.772460938 c 0
+EndSplineSet
+Validated: 33
+EndChar
+
+StartChar: hyphen
+Encoding: 45 45 63
+Width: 421
+Flags: W
+HStem: 286.444 61.2959<136.08 162.178 393.729 419.825>
+VStem: 134.851 286.204<287.067 347.117>
+LayerCount: 2
+Fore
+SplineSet
+162.177734375 347.740234375 m 2
+ 162.177734375 347.740234375 393.728515625 347.739257812 393.728515625 347.740234375 c 1
+ 408.810546875 347.740234375 421.0546875 334.006835938 421.0546875 317.091796875 c 0
+ 421.0546875 300.176757812 408.810546875 286.444335938 393.728515625 286.444335938 c 2
+ 393.728515625 286.444335938 162.176757812 286.444335938 162.177734375 286.444335938 c 1
+ 147.095703125 286.444335938 134.850585938 300.176757812 134.850585938 317.091796875 c 0
+ 134.850585938 334.006835938 147.095703125 347.740234375 162.177734375 347.740234375 c 2
+EndSplineSet
+Validated: 33
+EndChar
+
+StartChar: colon
+Encoding: 58 58 64
+Width: 257
+Flags: W
+HStem: 107.193 122.592<149.806 242.487> 404.398 122.592<149.806 242.487>
+VStem: 134.851 122.592<122.149 214.83 419.354 512.035>
+LayerCount: 2
+Fore
+SplineSet
+196.145507812 526.990234375 m 0
+ 229.975585938 526.990234375 257.442382812 499.525390625 257.442382812 465.6953125 c 0
+ 257.442382812 431.865234375 229.9765625 404.3984375 196.145507812 404.3984375 c 0
+ 162.31640625 404.399414062 134.850585938 431.865234375 134.850585938 465.6953125 c 0
+ 134.8515625 499.524414062 162.31640625 526.989257812 196.145507812 526.990234375 c 0
+196.145507812 229.78515625 m 0
+ 229.975585938 229.78515625 257.442382812 202.3203125 257.442382812 168.490234375 c 0
+ 257.442382812 134.66015625 229.9765625 107.193359375 196.145507812 107.193359375 c 0
+ 162.31640625 107.194335938 134.850585938 134.66015625 134.850585938 168.490234375 c 0
+ 134.8515625 202.319335938 162.31640625 229.784179688 196.145507812 229.78515625 c 0
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: semicolon
+Encoding: 59 59 65
+Width: 257
+Flags: W
+HStem: 45.8984 57.418<134.885 152.914> 404.398 122.592<149.806 242.487>
+VStem: 134.851 122.592<120.402 214.838 419.354 512.035>
+LayerCount: 2
+Fore
+SplineSet
+196.145507812 526.990234375 m 0
+ 229.9765625 526.990234375 257.442382812 499.5234375 257.442382812 465.693359375 c 0
+ 257.442382812 431.86328125 229.975585938 404.3984375 196.145507812 404.3984375 c 0
+ 162.31640625 404.399414062 134.8515625 431.864257812 134.850585938 465.693359375 c 0
+ 134.850585938 499.5234375 162.31640625 526.989257812 196.145507812 526.990234375 c 0
+196.147460938 229.78515625 m 0
+ 230.000976562 229.78515625 257.442382812 202.342773438 257.442382812 168.490234375 c 0
+ 257.442382812 121.071289062 205.974609375 45.8984375 152.538085938 45.8984375 c 0
+ 134.850585938 45.8984375 134.850585938 45.8974609375 134.850585938 73.28515625 c 0
+ 134.850585938 97.552734375 134.8515625 97.5380859375 147.059570312 103.31640625 c 0
+ 180.799804688 119.28515625 134.850585938 120.931640625 134.850585938 168.490234375 c 0
+ 134.850585938 202.342773438 162.294921875 229.78515625 196.147460938 229.78515625 c 0
+EndSplineSet
+Validated: 33
+EndChar
+
+StartChar: question
+Encoding: 63 63 66
+Width: 257
+Flags: W
+HStem: 107.193 122.592<149.799 242.495> 608.852 61.2979<137.004 254.957>
+VStem: 57.041 65.1895<540.689 591.28> 134.852 122.592<122.141 214.838> 165.498 61.2949<276.584 422.208> 277.875 61.2969<498.286 584.585>
+LayerCount: 2
+Fore
+SplineSet
+196.146484375 670.149414062 m 0xec
+ 275.13671875 670.149414062 338.8515625 636.724609375 339.171875 540.298828125 c 0
+ 339.4921875 443.873046875 226.79296875 443.443359375 226.79296875 380.3046875 c 2
+ 226.79296875 291.384765625 l 2
+ 226.79296875 276.565429688 226.793945312 276.563476562 196.146484375 276.564453125 c 0
+ 165.499023438 276.564453125 165.498046875 276.564453125 165.498046875 291.384765625 c 0
+ 165.498046875 380 165.497070312 276.565429688 165.498046875 380.3046875 c 0
+ 165.499023438 476.422851562 277.255859375 477.075195312 277.875 540.298828125 c 0
+ 277.875 578.16015625 241.28515625 608.8515625 196.1484375 608.8515625 c 0
+ 163.501953125 608.852539062 135.32421875 592.797851562 122.23046875 569.5859375 c 0
+ 114.418945312 540.298828125 114.418945312 540.298828125 83.771484375 540.298828125 c 0
+ 53.123046875 540.298828125 53.123046875 540.298828125 57.041015625 570.611328125 c 0
+ 72.078125 627.705078125 128.65234375 670.1484375 196.146484375 670.149414062 c 0xec
+196.146484375 229.78515625 m 0
+ 229.999023438 229.78515625 257.442382812 202.342773438 257.443359375 168.490234375 c 0
+ 257.443359375 134.63671875 230 107.192382812 196.146484375 107.193359375 c 0
+ 162.293945312 107.193359375 134.8515625 134.63671875 134.8515625 168.490234375 c 0xf4
+ 134.852539062 202.341796875 162.294921875 229.784179688 196.146484375 229.78515625 c 0
+EndSplineSet
+Validated: 33
+EndChar
+
+StartChar: y
+Encoding: -1 121 67
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+EndChar
+
+StartChar: turnedV
+Encoding: 277 652 68
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.152 61.2959<1.38862 30.6582 480.453 509.722> 713.957 20G<224.908 286.202>
+LayerCount: 2
+Fore
+SplineSet
+255.555664062 800 m 6
+ 250.177734375 799.999023438 244.89453125 798.583007812 240.237304688 795.89453125 c 6
+ 145.98046875 741.47265625 l 5
+ 15.3291015625 666.041992188 l 6
+ 0.66796875 657.577148438 -4.353515625 638.829101562 4.1142578125 624.169921875 c 4
+ 12.5791015625 609.513671875 31.3203125 604.494140625 45.9765625 612.956054688 c 6
+ 176.627929688 688.387695312 l 5
+ 224.908203125 716.263671875 l 5
+ 255.555664062 733.95703125 l 5
+ 286.202148438 716.263671875 l 5
+ 334.483398438 688.387695312 l 5
+ 465.134765625 612.956054688 l 6
+ 479.791015625 604.494140625 498.532226562 609.513671875 506.99609375 624.169921875 c 4
+ 515.463867188 638.829101562 510.442382812 657.577148438 495.78125 666.041992188 c 6
+ 270.881835938 795.889648438 l 5
+ 269.508789062 796.68359375 268.059570312 797.333007812 266.583984375 797.903320312 c 4
+ 263.076171875 799.2578125 259.348632812 799.997070312 255.561523438 799.998046875 c 6
+ 255.555664062 800 l 6
+30.658203125 410.448242188 m 6
+ 13.732421875 410.44921875 0.0107421875 396.7265625 0.0107421875 379.80078125 c 4
+ 0.0107421875 362.874023438 13.732421875 349.15234375 30.658203125 349.15234375 c 6
+ 480.453125 349.15234375 l 6
+ 497.37890625 349.15234375 511.099609375 362.874023438 511.099609375 379.80078125 c 4
+ 511.099609375 396.7265625 497.37890625 410.44921875 480.453125 410.448242188 c 6
+ 30.658203125 410.448242188 l 6
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 34 subtable" degree turnedV
+MultipleSubs2: "Multiple Substitution lookup 11 subtable" degree turnedV
+EndChar
+
+StartChar: upsilon_r
+Encoding: 278 -1 69
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.155 61.2969<480.453 509.724>
+VStem: 0 61.2939<221.728 250.996 639.5 668.771>
+LayerCount: 2
+Fore
+SplineSet
+256.553710938 799.983398438 m 4
+ 253.546875 800.08203125 250.537109375 799.737304688 247.62109375 798.956054688 c 4
+ 239.767578125 796.8515625 233.072265625 791.711914062 229.008789062 784.668945312 c 4
+ 220.549804688 770.010742188 225.57421875 751.26953125 240.231445312 742.807617188 c 6
+ 465.134765625 612.958007812 l 6
+ 479.791015625 604.497070312 498.53125 609.516601562 506.99609375 624.170898438 c 4
+ 515.463867188 638.829101562 510.443359375 657.578125 495.783203125 666.04296875 c 6
+ 270.87890625 795.891601562 l 6
+ 267.393554688 797.904296875 263.545898438 799.212890625 259.555664062 799.73828125 c 4
+ 258.557617188 799.870117188 257.555664062 799.951171875 256.553710938 799.983398438 c 4
+30.6484375 670.1484375 m 4
+ 13.7216796875 670.1484375 0 656.426757812 0 639.5 c 6
+ 0 379.803710938 l 6
+ 0 362.877929688 13.7216796875 349.155273438 30.6484375 349.155273438 c 6
+ 480.453125 349.155273438 l 6
+ 497.379882812 349.155273438 511.1015625 362.877929688 511.1015625 379.803710938 c 4
+ 511.1015625 396.73046875 497.379882812 410.452148438 480.453125 410.452148438 c 6
+ 61.2939453125 410.452148438 l 5
+ 61.2939453125 639.5 l 6
+ 61.2939453125 656.426757812 47.57421875 670.1484375 30.6484375 670.1484375 c 4
+30.6484375 252.377929688 m 5
+ 13.72265625 252.377929688 0 238.655273438 0 221.729492188 c 6
+ 0 176.172851562 l 5
+ 0 169.947265625 l 5
+ 0 91.8896484375 l 5
+ 0 91.8701171875 l 6
+ -0.0009765625 89.193359375 0.3486328125 86.5234375 1.0400390625 83.9375 c 4
+ 1.734375 81.3515625 2.7646484375 78.8662109375 4.103515625 76.5478515625 c 4
+ 6.79296875 71.8896484375 10.6630859375 68.021484375 15.3212890625 65.33203125 c 6
+ 101.698242188 15.4599609375 l 5
+ 122.807617188 3.271484375 l 5
+ 240.211914062 -64.5068359375 l 5
+ 240.2265625 -64.5205078125 l 6
+ 242.545898438 -65.8603515625 245.030273438 -66.8916015625 247.6171875 -67.5849609375 c 4
+ 250.203125 -68.27734375 252.870117188 -68.62890625 255.547851562 -68.6279296875 c 4
+ 260.92578125 -68.6279296875 266.2109375 -67.2119140625 270.868164062 -64.5224609375 c 6
+ 495.78125 65.3251953125 l 6
+ 510.44140625 73.7890625 515.463867188 92.541015625 506.99609375 107.200195312 c 4
+ 498.53125 121.85546875 479.7890625 126.873046875 465.1328125 118.411132812 c 6
+ 286.198242188 15.103515625 l 5
+ 255.551757812 -2.58984375 l 5
+ 224.903320312 15.107421875 l 5
+ 153.456054688 56.3525390625 l 5
+ 132.34375 68.541015625 l 5
+ 91.9423828125 91.8681640625 l 5
+ 61.298828125 109.561523438 l 5
+ 61.298828125 144.951171875 l 5
+ 61.298828125 169.943359375 l 5
+ 61.298828125 176.170898438 l 5
+ 61.298828125 221.727539062 l 6
+ 61.298828125 238.653320312 47.576171875 252.374023438 30.650390625 252.373046875 c 5
+ 30.6484375 252.377929688 l 5
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 39 subtable" degree upsilon_r
+MultipleSubs2: "Multiple Substitution lookup 16 subtable" degree upsilon_r
+Ligature2: "Ligatures subtable" upsilon r
+EndChar
+
+StartChar: reverseepsilon_r
+Encoding: 279 605 70
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.155 61.2969<480.453 509.724>
+VStem: 0 61.2939<221.728 250.996 639.5 668.771>
+LayerCount: 2
+Fore
+SplineSet
+256.553710938 799.983398438 m 4
+ 253.546875 800.08203125 250.537109375 799.737304688 247.62109375 798.956054688 c 4
+ 239.767578125 796.8515625 233.072265625 791.711914062 229.008789062 784.668945312 c 4
+ 220.549804688 770.010742188 225.57421875 751.26953125 240.231445312 742.807617188 c 6
+ 465.134765625 612.958007812 l 6
+ 479.791015625 604.497070312 498.53125 609.516601562 506.99609375 624.170898438 c 4
+ 515.463867188 638.829101562 510.443359375 657.578125 495.783203125 666.04296875 c 6
+ 270.87890625 795.891601562 l 6
+ 267.393554688 797.904296875 263.545898438 799.212890625 259.555664062 799.73828125 c 4
+ 258.557617188 799.870117188 257.555664062 799.951171875 256.553710938 799.983398438 c 4
+30.6484375 670.1484375 m 4
+ 13.7216796875 670.1484375 0 656.426757812 0 639.5 c 6
+ 0 379.803710938 l 6
+ 0 362.877929688 13.7216796875 349.155273438 30.6484375 349.155273438 c 6
+ 480.453125 349.155273438 l 6
+ 497.379882812 349.155273438 511.1015625 362.877929688 511.1015625 379.803710938 c 4
+ 511.1015625 396.73046875 497.379882812 410.452148438 480.453125 410.452148438 c 6
+ 61.2939453125 410.452148438 l 5
+ 61.2939453125 639.5 l 6
+ 61.2939453125 656.426757812 47.57421875 670.1484375 30.6484375 670.1484375 c 4
+30.6484375 252.377929688 m 5
+ 13.72265625 252.377929688 0 238.655273438 0 221.729492188 c 6
+ 0 176.172851562 l 5
+ 0 169.947265625 l 5
+ 0 91.8896484375 l 5
+ 0 91.8701171875 l 6
+ -0.0009765625 89.193359375 0.3486328125 86.5234375 1.0400390625 83.9375 c 4
+ 1.734375 81.3515625 2.7646484375 78.8662109375 4.103515625 76.5478515625 c 4
+ 6.79296875 71.8896484375 10.6630859375 68.021484375 15.3212890625 65.33203125 c 6
+ 101.698242188 15.4599609375 l 5
+ 122.807617188 3.271484375 l 5
+ 240.211914062 -64.5068359375 l 5
+ 240.2265625 -64.5205078125 l 6
+ 242.545898438 -65.8603515625 245.030273438 -66.8916015625 247.6171875 -67.5849609375 c 4
+ 250.203125 -68.27734375 252.870117188 -68.62890625 255.547851562 -68.6279296875 c 4
+ 260.92578125 -68.6279296875 266.2109375 -67.2119140625 270.868164062 -64.5224609375 c 6
+ 495.78125 65.3251953125 l 6
+ 510.44140625 73.7890625 515.463867188 92.541015625 506.99609375 107.200195312 c 4
+ 498.53125 121.85546875 479.7890625 126.873046875 465.1328125 118.411132812 c 6
+ 286.198242188 15.103515625 l 5
+ 255.551757812 -2.58984375 l 5
+ 224.903320312 15.107421875 l 5
+ 153.456054688 56.3525390625 l 5
+ 132.34375 68.541015625 l 5
+ 91.9423828125 91.8681640625 l 5
+ 61.298828125 109.561523438 l 5
+ 61.298828125 144.951171875 l 5
+ 61.298828125 169.943359375 l 5
+ 61.298828125 176.170898438 l 5
+ 61.298828125 221.727539062 l 6
+ 61.298828125 238.653320312 47.576171875 252.374023438 30.650390625 252.373046875 c 5
+ 30.6484375 252.377929688 l 5
+EndSplineSet
+Validated: 41
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 38 subtable" degree reverseepsilon_r
+MultipleSubs2: "Multiple Substitution lookup 15 subtable" degree reverseepsilon_r
+Ligature2: "Ligatures subtable" three r
+EndChar
+
+StartChar: scripta
+Encoding: 280 593 71
+Width: 449
+VWidth: 824
+Flags: W
+HStem: 349.154 61.2949<61.3008 509.733> 780 20G<255.551 256.892> 780 20G<255.551 256.892>
+VStem: 0 61.3008<62.6024 250.99 410.449 621.807>
+LayerCount: 2
+Fore
+SplineSet
+255.552734375 800 m 6xd0
+ 258.231445312 800 260.899414062 799.6484375 263.486328125 798.955078125 c 4
+ 271.33984375 796.849609375 278.034179688 791.709960938 282.09765625 784.66796875 c 4
+ 290.557617188 770.009765625 285.534179688 751.268554688 270.876953125 742.806640625 c 6
+ 184.5078125 692.943359375 l 5
+ 156.412109375 676.720703125 l 5
+ 91.94921875 639.501953125 l 5
+ 61.30078125 621.806640625 l 5
+ 61.30078125 586.419921875 l 5
+ 61.30078125 410.44921875 l 5
+ 480.462890625 410.44921875 l 6
+ 497.389648438 410.44921875 511.111328125 396.7265625 511.111328125 379.80078125 c 4
+ 511.111328125 362.874023438 497.389648438 349.154296875 480.462890625 349.154296875 c 6
+ 30.66015625 349.154296875 l 5
+ 30.6484375 349.154296875 l 6
+ 26.6630859375 349.162109375 22.7177734375 349.946289062 19.033203125 351.46484375 c 4
+ 18.9853515625 351.484375 18.93359375 351.48828125 18.88671875 351.509765625 c 4
+ 11.4111328125 354.618164062 5.4677734375 360.559570312 2.357421875 368.03515625 c 4
+ 2.3359375 368.084960938 2.330078125 368.140625 2.30859375 368.19140625 c 4
+ 0.7919921875 371.874023438 0.0107421875 375.819335938 0 379.802734375 c 6
+ 0 639.5078125 l 6
+ 0 644.885742188 1.4150390625 650.169921875 4.103515625 654.828125 c 4
+ 5.44140625 657.146484375 7.080078125 659.280273438 8.97265625 661.173828125 c 4
+ 10.8671875 663.067382812 13.0029296875 664.702148438 15.322265625 666.041015625 c 6
+ 15.34375 666.052734375 l 5
+ 125.76171875 729.8046875 l 5
+ 240.224609375 795.890625 l 6
+ 244.883789062 798.581054688 250.170898438 799.998046875 255.55078125 799.998046875 c 6
+ 255.552734375 800 l 6xd0
+30.650390625 252.369140625 m 4
+ 47.5771484375 252.368164062 61.2978515625 238.640625 61.296875 221.708984375 c 6
+ 61.296875 91.8818359375 l 6
+ 61.2978515625 74.94921875 47.576171875 61.2236328125 30.6484375 61.2236328125 c 4
+ 13.7216796875 61.224609375 -0.0009765625 74.9501953125 0 91.8818359375 c 6
+ 0 221.708984375 l 6
+ -0.0009765625 238.641601562 13.72265625 252.369140625 30.650390625 252.369140625 c 4
+EndSplineSet
+Validated: 33
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 29 subtable" degree scripta
+MultipleSubs2: "Multiple Substitution lookup 6 subtable" degree scripta
+EndChar
+
+StartChar: V
+Encoding: 86 86 72
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+Substitution2: "LetterToGlyph2 subtable" turnedV
+EndChar
+
+StartChar: three
+Encoding: 51 51 73
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+EndChar
+
+StartChar: upsilon
+Encoding: 281 650 74
+Width: 449
+Flags: W
+HStem: -68.6084 21G<252.74 261.197> 349.152 61.2969<480.463 509.732> 650.149 20G<22.1909 39.106>
+VStem: 0 61.2969<221.723 250.99 639.501 668.771>
+LayerCount: 2
+Fore
+SplineSet
+30.6484375 670.149414062 m 0
+ 47.5634765625 670.149414062 61.296875 656.416015625 61.296875 639.500976562 c 2
+ 61.296875 410.44921875 l 1
+ 61.296875 410.44921875 480.463867188 410.448242188 480.462890625 410.44921875 c 1
+ 497.377929688 410.44921875 511.111328125 396.715820312 511.111328125 379.80078125 c 0
+ 511.111328125 362.885742188 497.377929688 349.15234375 480.462890625 349.15234375 c 2
+ 480.462890625 349.15234375 30.6416015625 349.159179688 30.6484375 349.15234375 c 1
+ 27.6015625 349.188476562 24.6533203125 349.67578125 21.880859375 350.541015625 c 0
+ 21.001953125 350.858398438 20.125 351.221679688 19.28515625 351.615234375 c 0
+ 17.3837890625 352.357421875 15.55859375 353.290039062 13.86328125 354.37890625 c 0
+ 12.9580078125 355 12.1015625 355.657226562 11.26953125 356.369140625 c 0
+ 9.783203125 357.600585938 8.443359375 358.94140625 7.212890625 360.427734375 c 0
+ 6.5029296875 361.256835938 5.84765625 362.110351562 5.228515625 363.01171875 c 0
+ 4.1416015625 364.706054688 3.2099609375 366.530273438 2.46875 368.4296875 c 0
+ 2.072265625 369.274414062 1.7060546875 370.155273438 1.38671875 371.0390625 c 0
+ 0.5234375 373.809570312 0.0361328125 376.755859375 0 379.80078125 c 2
+ 0 379.80078125 0.0009765625 639.500976562 0 639.500976562 c 1
+ 0 656.416015625 13.7333984375 670.149414062 30.6484375 670.149414062 c 0
+30.6484375 252.369140625 m 0
+ 47.5625 252.369140625 61.2958984375 238.63671875 61.296875 221.72265625 c 2
+ 61.294921875 109.56640625 l 1
+ 61.294921875 109.56640625 270.826171875 -11.453125 270.87890625 -11.439453125 c 0
+ 280.0546875 -16.7373046875 286.18359375 -26.6669921875 286.18359375 -38.0146484375 c 0
+ 286.18359375 -43.58203125 284.696289062 -48.8037109375 282.09765625 -53.3046875 c 0
+ 276.799804688 -62.48046875 266.87109375 -68.6083984375 255.5234375 -68.6083984375 c 0
+ 249.956054688 -68.6083984375 244.734375 -67.12109375 240.232421875 -64.521484375 c 2
+ 240.232421875 -64.521484375 15.33203125 65.32421875 15.32421875 65.330078125 c 0
+ 14.8271484375 65.6875 14.3486328125 66.0546875 13.875 66.44140625 c 0
+ 12.5537109375 67.302734375 11.3203125 68.2490234375 10.150390625 69.298828125 c 0
+ 9.419921875 69.9619140625 8.7373046875 70.64453125 8.07421875 71.375 c 0
+ 7.0283203125 72.541015625 6.0859375 73.76953125 5.2265625 75.0859375 c 0
+ 4.685546875 75.8642578125 4.181640625 76.6669921875 3.712890625 77.49609375 c 0
+ 2.947265625 78.982421875 2.2880859375 80.568359375 1.771484375 82.18359375 c 0
+ 1.48046875 82.919921875 1.2109375 83.689453125 0.9765625 84.453125 c 0
+ 0.361328125 86.828125 0.021484375 89.3095703125 0 91.87109375 c 2
+ 0 91.87109375 0.0009765625 221.72265625 0 221.72265625 c 1
+ 0.0009765625 238.63671875 13.734375 252.369140625 30.6484375 252.369140625 c 0
+EndSplineSet
+Validated: 33
+Position2: "Single Positioning lookup 2 subtable" dx=0 dy=0 dh=-449 dv=0
+MultipleSubs2: "Multiple Substitution lookup 32 subtable" degree upsilon
+MultipleSubs2: "Multiple Substitution lookup 9 subtable" degree upsilon
+EndChar
+
+StartChar: Z
+Encoding: 90 90 75
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+Substitution2: "LetterToGlyph2 subtable" ezh
+EndChar
+
+StartChar: S
+Encoding: 83 83 76
+Width: 0
+Flags: W
+LayerCount: 2
+Fore
+Validated: 1
+Substitution2: "LetterToGlyph2 subtable" esh
+EndChar
+EndChars
+EndSplineFont
